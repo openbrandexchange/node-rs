@@ -6,7 +6,7 @@ Thank you for helping. This is the reference node of Open Brand Exchange, writte
 
 - Bugs and ideas: open an issue. Security problems: see [SECURITY.md](SECURITY.md), never a public issue.
 - Protocol changes start in [openbrandexchange/spec](https://github.com/openbrandexchange/spec); this repository follows the spec.
-- Admin screens live in [admin-ui](https://github.com/openbrandexchange/admin-ui) and are vendored here in `ui/dist` with `scripts/update-ui.sh`.
+- Admin screens live in [admin-ui](https://github.com/openbrandexchange/admin-ui) and are vendored here in `crates/obx-portal-ui/dist` with `scripts/update-ui.sh`.
 
 ## Development
 
