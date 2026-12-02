@@ -1,0 +1,30 @@
+[package]
+name = "obx-portal-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords = ["obx", "open-brand-exchange", "portal", "axum", "ui"]
+categories = ["web-programming::http-server"]
+description = "Embedded Open Brand Exchange web UI (retailer portal + brand admin SPA) with Axum serving helpers and sub-path base-href rewriting"
+readme = "README.md"
+include = [
+    "Cargo.toml",
+    "README.md",
+    "src/**",
+    "dist/**",
+]
+
+[lints]
+workspace = true
+
+[dependencies]
+axum = { version = "0.8", default-features = false }
+mime_guess = "2"
+rust-embed = "8"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tokio = { version = "1", features = ["macros", "rt"] }

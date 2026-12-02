@@ -22,9 +22,9 @@ under the same licence (Developer Certificate of Origin, see CONTRIBUTING.md).
 
 This product includes:
 
-- The Open Brand Exchange admin UI (ui/dist), Apache-2.0,
+- The Open Brand Exchange admin UI (crates/obx-portal-ui/dist), Apache-2.0,
   https://github.com/openbrandexchange/admin-ui. Its own licence and
-  third-party notices are shipped with it in ui/dist.
+  third-party notices are shipped with it in crates/obx-portal-ui/dist.
 - Schemas, vocabularies and fixtures of the Open Brand Exchange
   specification (crates/obx-types/spec/, crates/obx-conformance/fixtures/,
   crates/obx-types/tests/branding-fallback.json), CC-BY-4.0, "Open Brand Exchange specification, © Open Brand
