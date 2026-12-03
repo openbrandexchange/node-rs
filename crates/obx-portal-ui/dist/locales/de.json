@@ -30,7 +30,7 @@
     "retry": "Erneut versuchen",
     "secret": "Geheimnis",
     "shownOnce": "Kopieren Sie es jetzt und bewahren Sie es sicher auf. Zu Ihrer Sicherheit wird es nur dieses eine Mal angezeigt.",
-    "worksWith": "Funktioniert mit Open Brand Exchange",
+    "hostedBy": "gehostet von {{name}}",
     "opensInNewTab": "öffnet sich in einem neuen Tab"
   },
   "fields": {

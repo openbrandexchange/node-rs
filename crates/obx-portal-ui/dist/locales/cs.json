@@ -30,7 +30,7 @@
     "retry": "Zkusit znovu",
     "secret": "Tajný klíč",
     "shownOnce": "Zkopírujte si ho hned a uložte na bezpečné místo. Z bezpečnostních důvodů se zobrazí jen tentokrát.",
-    "worksWith": "Funguje s Open Brand Exchange",
+    "hostedBy": "hostuje {{name}}",
     "opensInNewTab": "otevře se na nové kartě"
   },
   "fields": {

@@ -30,7 +30,7 @@
     "retry": "Réessayer",
     "secret": "Secret",
     "shownOnce": "Copiez-le maintenant et conservez-le en lieu sûr. Pour votre sécurité, il ne s'affiche qu'une seule fois.",
-    "worksWith": "Compatible Open Brand Exchange",
+    "hostedBy": "hébergé par {{name}}",
     "opensInNewTab": "s'ouvre dans un nouvel onglet"
   },
   "fields": {

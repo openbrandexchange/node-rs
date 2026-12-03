@@ -30,7 +30,7 @@
     "retry": "Yritä uudelleen",
     "secret": "Salaisuus",
     "shownOnce": "Kopioi se nyt ja säilytä turvallisessa paikassa. Turvallisuussyistä se näytetään vain tämän kerran.",
-    "worksWith": "Toimii Open Brand Exchangen kanssa",
+    "hostedBy": "ylläpitäjä: {{name}}",
     "opensInNewTab": "avautuu uuteen välilehteen"
   },
   "fields": {

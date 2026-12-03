@@ -30,7 +30,7 @@
     "retry": "Proovi uuesti",
     "secret": "Saladus",
     "shownOnce": "Kopeerige see kohe ja hoidke turvalises kohas. Turvalisuse huvides näidatakse seda ainult ühe korra.",
-    "worksWith": "Töötab koos Open Brand Exchange'iga",
+    "hostedBy": "majutab {{name}}",
     "opensInNewTab": "avaneb uuel vahekaardil"
   },
   "fields": {

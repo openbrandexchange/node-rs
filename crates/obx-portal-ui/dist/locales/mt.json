@@ -30,7 +30,7 @@
     "retry": "Erġa’ pprova",
     "secret": "Ċavetta sigrieta",
     "shownOnce": "Ikkopjaha issa u żommha f’post sigur. Għal raġunijiet ta’ sigurtà, tintwera biss din id-darba.",
-    "worksWith": "Jaħdem ma’ Open Brand Exchange",
+    "hostedBy": "ospitat minn {{name}}",
     "opensInNewTab": "jinfetaħ f’tab ġdida"
   },
   "fields": {

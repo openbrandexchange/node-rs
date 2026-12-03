@@ -30,7 +30,7 @@
     "retry": "Opnieuw proberen",
     "secret": "Geheim",
     "shownOnce": "Kopieer het nu en bewaar het op een veilige plek. Voor je veiligheid tonen we het maar één keer.",
-    "worksWith": "Werkt met Open Brand Exchange",
+    "hostedBy": "gehost door {{name}}",
     "opensInNewTab": "opent in een nieuw tabblad"
   },
   "fields": {

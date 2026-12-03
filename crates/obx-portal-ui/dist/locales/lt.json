@@ -30,7 +30,7 @@
     "retry": "Bandyti dar kartą",
     "secret": "Slaptas raktas",
     "shownOnce": "Nukopijuokite jį dabar ir laikykite saugioje vietoje. Saugumo sumetimais jis rodomas tik dabar.",
-    "worksWith": "Veikia su Open Brand Exchange",
+    "hostedBy": "priegloba: {{name}}",
     "opensInNewTab": "atsidaro naujame skirtuke"
   },
   "fields": {

@@ -30,7 +30,7 @@
     "retry": "Próbálja újra",
     "secret": "Titkos kulcs",
     "shownOnce": "Másolja ki most, és tárolja biztonságos helyen. Biztonsági okokból csak most jelenik meg.",
-    "worksWith": "Működik az Open Brand Exchange-dzsel",
+    "hostedBy": "üzemelteti: {{name}}",
     "opensInNewTab": "új lapon nyílik meg"
   },
   "fields": {

@@ -30,7 +30,7 @@
     "retry": "Mēģināt vēlreiz",
     "secret": "Slepenā atslēga",
     "shownOnce": "Nokopējiet to tagad un glabājiet drošā vietā. Drošības apsvērumu dēļ tā tiek parādīta tikai tagad.",
-    "worksWith": "Darbojas ar Open Brand Exchange",
+    "hostedBy": "mitina {{name}}",
     "opensInNewTab": "atveras jaunā cilnē"
   },
   "fields": {

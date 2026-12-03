@@ -30,7 +30,7 @@
     "retry": "Poskusi znova",
     "secret": "Skrivni ključ",
     "shownOnce": "Takoj ga kopirajte in shranite na varno mesto. Iz varnostnih razlogov je prikazan samo zdaj.",
-    "worksWith": "Deluje z Open Brand Exchange",
+    "hostedBy": "gosti {{name}}",
     "opensInNewTab": "odpre se v novem zavihku"
   },
   "fields": {

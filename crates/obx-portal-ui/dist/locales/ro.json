@@ -30,7 +30,7 @@
     "retry": "Încearcă din nou",
     "secret": "Cheie secretă",
     "shownOnce": "Copiați-o acum și păstrați-o într-un loc sigur. Din motive de securitate, este afișată doar acum.",
-    "worksWith": "Funcționează cu Open Brand Exchange",
+    "hostedBy": "găzduit de {{name}}",
     "opensInNewTab": "se deschide într-o filă nouă"
   },
   "fields": {

@@ -1,0 +1,1 @@
+const t="mx-auto w-full max-w-[76rem] px-4 @[40rem]:px-6 @5xl:px-8",x="@5xl:top-[5.25rem]",a="display text-3xl text-stone-900 @[40rem]:text-[2rem]",e="mx-auto w-full max-w-4xl";export{x as B,t as P,e as R,a};

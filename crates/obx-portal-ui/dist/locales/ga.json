@@ -30,7 +30,7 @@
     "retry": "Bain triail eile as",
     "secret": "Eochair rúnda",
     "shownOnce": "Cóipeáil anois í agus coinnigh in áit shábháilte í. Ar chúiseanna slándála, ní thaispeántar í ach an uair seo.",
-    "worksWith": "Oibríonn sé le Open Brand Exchange",
+    "hostedBy": "óstáilte ag {{name}}",
     "opensInNewTab": "osclaítear i gcluaisín nua é"
   },
   "fields": {

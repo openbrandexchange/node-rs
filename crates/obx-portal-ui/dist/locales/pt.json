@@ -30,7 +30,7 @@
     "retry": "Tentar novamente",
     "secret": "Segredo",
     "shownOnce": "Copie-o agora e guarde-o num local seguro. Por segurança, só é mostrado desta vez.",
-    "worksWith": "Funciona com Open Brand Exchange",
+    "hostedBy": "alojado por {{name}}",
     "opensInNewTab": "abre num novo separador"
   },
   "fields": {

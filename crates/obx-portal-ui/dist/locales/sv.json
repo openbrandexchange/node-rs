@@ -30,7 +30,7 @@
     "retry": "Försök igen",
     "secret": "Hemlighet",
     "shownOnce": "Kopiera den nu och spara den på ett säkert ställe. Av säkerhetsskäl visas den bara den här gången.",
-    "worksWith": "Fungerar med Open Brand Exchange",
+    "hostedBy": "drivs av {{name}}",
     "opensInNewTab": "öppnas i en ny flik"
   },
   "fields": {
