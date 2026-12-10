@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openbrandexchange.com/schemas/v0.3/Set.json",
+  "type": "object",
+  "title": "Set",
+  "description": "A brand-curated outfit or product set pairing two or more visible product colours (proposal 0011). Only visible members appear; a set with fewer than two visible members is not visible to retailers.",
+  "properties": {
+    "id": {
+      "$ref": "Common.json#/$defs/Id"
+    },
+    "external_id": {
+      "$ref": "Common.json#/$defs/ExternalId"
+    },
+    "brand_id": {
+      "$ref": "Common.json#/$defs/Id"
+    },
+    "name": {
+      "anyOf": [
+        {
+          "$ref": "LocalizedText.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Optional display name of the outfit or set."
+    },
+    "members": {
+      "type": "array",
+      "minItems": 2,
+      "description": "Visible product colours in this set, ordered by position ascending.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "$ref": "Common.json#/$defs/Id"
+          },
+          "color_code": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 64,
+            "description": "Colour code of the paired product (matches Variant.color.code), or null when the whole product is referenced."
+          },
+          "gtins": {
+            "type": "array",
+            "items": {
+              "$ref": "Common.json#/$defs/Gtin14"
+            },
+            "uniqueItems": true,
+            "description": "Normalised GTIN-14 codes of the visible variants of this member, so a consumer can match the member against its own catalog by barcode even when it only carries a subset of sizes."
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1-based display order of the member within the set."
+          }
+        },
+        "required": [
+          "product_id",
+          "gtins",
+          "position"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-[a-z0-9]+-[a-z0-9_-]+$": true
+        }
+      }
+    },
+    "updated_at": {
+      "$ref": "Common.json#/$defs/DateTime"
+    },
+    "language_fallbacks": {
+      "$ref": "Common.json#/$defs/LanguageFallbacks",
+      "description": "Only present when the request selected a language (`lang` or `Accept-Language`, protocol.md §2.3): which localised fields of this object fell back to another language."
+    }
+  },
+  "required": [
+    "id",
+    "external_id",
+    "brand_id",
+    "members",
+    "updated_at"
+  ],
+  "additionalProperties": false,
+  "patternProperties": {
+    "^x-[a-z0-9]+-[a-z0-9_-]+$": true
+  }
+}

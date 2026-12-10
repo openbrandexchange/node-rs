@@ -370,6 +370,32 @@ impl Client {
             .await
     }
 
+    /// One page of product sets (capability `sets`, proposal 0011).
+    pub async fn sets(&self, q: &ProductQuery) -> Result<Page<Value>> {
+        let mut query: Vec<(&str, String)> = Vec::new();
+        if let Some(b) = &q.brand_id {
+            query.push(("brand_id", b.clone()));
+        }
+        if let Some(u) = &q.updated_since {
+            query.push(("updated_since", u.clone()));
+        }
+        if !q.ids.is_empty() {
+            query.push(("ids", q.ids.join(",")));
+        }
+        if let Some(c) = &q.cursor {
+            query.push(("cursor", c.clone()));
+        }
+        if let Some(l) = q.limit {
+            query.push(("limit", l.to_string()));
+        }
+        self.get_json("/obx/v1/sets", &query).await
+    }
+
+    pub async fn set(&self, id: &str) -> Result<Value> {
+        self.get_json(&format!("/obx/v1/sets/{}", seg(id)), &[])
+            .await
+    }
+
     /// Up to 2000 GTINs (POST `/obx/v1/products:by-gtin`).
     pub async fn by_gtin(&self, gtins: &[String]) -> Result<GtinLookup> {
         let u = self.url("/obx/v1/products:by-gtin")?;
