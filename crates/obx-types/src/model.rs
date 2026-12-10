@@ -376,6 +376,30 @@ pub struct VariantRep {
     pub size_length: Option<String>,
     pub size_system: Option<String>,
     pub measurements: Option<Measurements>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub related_gtins: Option<Vec<String>>,
+    #[serde(flatten, deserialize_with = "ext_only", default)]
+    pub ext: Ext,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+pub struct SetMemberRep {
+    pub product_id: String,
+    pub color_code: Option<String>,
+    #[serde(default)]
+    pub gtins: Vec<String>,
+    pub position: i64,
+    #[serde(flatten, deserialize_with = "ext_only", default)]
+    pub ext: Ext,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+pub struct SetRep {
+    pub id: String,
+    pub external_id: String,
+    pub brand_id: String,
+    pub name: Option<LocalizedText>,
+    pub members: Vec<SetMemberRep>,
     #[serde(flatten, deserialize_with = "ext_only", default)]
     pub ext: Ext,
 }
@@ -493,6 +517,7 @@ pub const KIND_BRAND: &str = "brand";
 pub const KIND_PRODUCT: &str = "product";
 pub const KIND_VARIANT: &str = "variant";
 pub const KIND_ASSET: &str = "asset";
+pub const KIND_SET: &str = "set";
 
 pub fn table_of(kind: &str) -> &'static str {
     match kind {

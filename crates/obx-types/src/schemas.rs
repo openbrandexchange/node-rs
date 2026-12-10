@@ -176,4 +176,38 @@ mod tests {
         );
         assert!(validate("ProductInput", &doc).is_empty());
     }
+
+    #[test]
+    fn set_and_related_gtins_validate() {
+        let set_doc = serde_json::json!({
+            "id": "set_101",
+            "external_id": "look-01",
+            "brand_id": "brd_1",
+            "name": {"nl": "Look 01"},
+            "members": [
+                {"product_id": "prd_1", "color_code": "18", "gtins": ["08721613128265"], "position": 1},
+                {"product_id": "prd_2", "color_code": "18", "gtins": ["08721613132392"], "position": 2}
+            ],
+            "updated_at": "2026-12-10T00:00:00Z"
+        });
+        assert!(validate_strict("Set", &set_doc).is_empty());
+
+        let variant_doc = serde_json::json!({
+            "id": "var_1",
+            "external_id": "NKS03098-18-S",
+            "product_id": "prd_1",
+            "brand_id": "brd_1",
+            "gtin": "08721613128265",
+            "gtin_original": "8721613128265",
+            "sku": null,
+            "color": {"code": "18", "name": {"nl": "Sand"}, "supplier_color": null, "family": null},
+            "size": "S",
+            "size_length": null,
+            "size_system": null,
+            "measurements": null,
+            "related_gtins": ["08721613132392"],
+            "updated_at": "2026-12-10T00:00:00Z"
+        });
+        assert!(validate_strict("Variant", &variant_doc).is_empty());
+    }
 }
