@@ -1170,6 +1170,12 @@
       "allCount": "Összes kollekció ({{count}})",
       "otherSeason": "Egyéb",
       "videoBadge": "Videót tartalmaz"
+    },
+    "media": {
+      "film": "Kampányfilm",
+      "reels": "Reels",
+      "stills": "Kampányképek",
+      "play": "Lejátszás"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Katalógus, Excel-import, hozzáférés viszonteladónként, statisztika",
     "refused": "Ez a demóban nem lehetséges.",
     "api": "Csak olvasható API-kulcs fejlesztőknek"
+  },
+  "join": {
+    "title": "Fiók létrehozása: {{brand}}",
+    "submit": "Fiók létrehozása",
+    "invalidTitle": "Ez a regisztrációs hivatkozás már nem érvényes",
+    "invalid": "Kérj új hivatkozást a márkától, vagy igényelj hozzáférést alább."
   }
 }

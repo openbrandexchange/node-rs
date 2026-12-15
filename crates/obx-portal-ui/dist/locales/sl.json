@@ -1232,6 +1232,12 @@
       "allCount": "Vse kolekcije ({{count}})",
       "otherSeason": "Drugo",
       "videoBadge": "Vključuje video"
+    },
+    "media": {
+      "film": "Film kampanje",
+      "reels": "Reels",
+      "stills": "Slike kampanje",
+      "play": "Predvajaj"
     }
   },
   "enum": {
@@ -1689,5 +1695,11 @@
     "asBrandHint": "Katalog, uvoz iz Excela, dostop po trgovcih, statistika",
     "refused": "V predstavitvi to ni mogoče.",
     "api": "API ključ samo za branje za razvijalce"
+  },
+  "join": {
+    "title": "Ustvarite račun pri {{brand}}",
+    "submit": "Ustvari račun",
+    "invalidTitle": "Ta povezava za registracijo ne velja več",
+    "invalid": "Prosite blagovno znamko za novo povezavo ali zaprosite za dostop spodaj."
   }
 }

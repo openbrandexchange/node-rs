@@ -1170,6 +1170,12 @@
       "allCount": "All collections ({{count}})",
       "otherSeason": "Other",
       "videoBadge": "Includes video"
+    },
+    "media": {
+      "film": "Campaign film",
+      "reels": "Reels",
+      "stills": "Campaign images",
+      "play": "Play"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Catalog, Excel import, access per retailer, statistics",
     "refused": "This is not possible in the demo.",
     "api": "Read-only API key for developers"
+  },
+  "join": {
+    "title": "Create your account at {{brand}}",
+    "submit": "Create account",
+    "invalidTitle": "This signup link is no longer valid",
+    "invalid": "Ask the brand for a new link or request access below."
   }
 }

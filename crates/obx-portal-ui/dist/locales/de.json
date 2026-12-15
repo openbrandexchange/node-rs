@@ -1170,6 +1170,12 @@
       "allCount": "Alle Kollektionen ({{count}})",
       "otherSeason": "Weitere",
       "videoBadge": "Enthält Video"
+    },
+    "media": {
+      "film": "Kampagnenfilm",
+      "reels": "Reels",
+      "stills": "Kampagnenbilder",
+      "play": "Abspielen"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Katalog, Excel-Import, Zugriff pro Händler, Statistiken",
     "refused": "In der Demo ist das nicht möglich.",
     "api": "API-Schlüssel nur zum Lesen für Entwickler"
+  },
+  "join": {
+    "title": "Konto bei {{brand}} erstellen",
+    "submit": "Konto erstellen",
+    "invalidTitle": "Dieser Anmeldelink ist nicht mehr gültig",
+    "invalid": "Bitte fordere bei der Marke einen neuen Link an oder beantrage unten Zugang."
   }
 }

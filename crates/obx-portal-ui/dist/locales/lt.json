@@ -1232,6 +1232,12 @@
       "allCount": "Visos kolekcijos ({{count}})",
       "otherSeason": "Kitos",
       "videoBadge": "Yra vaizdo įrašas"
+    },
+    "media": {
+      "film": "Kampanijos filmas",
+      "reels": "Reels",
+      "stills": "Kampanijos nuotraukos",
+      "play": "Leisti"
     }
   },
   "enum": {
@@ -1689,5 +1695,11 @@
     "asBrandHint": "Katalogas, Excel importas, prieiga pagal prekybininką, statistika",
     "refused": "Demonstracinėje versijoje to padaryti negalima.",
     "api": "Tik skaitymo API raktas kūrėjams"
+  },
+  "join": {
+    "title": "Sukurkite paskyrą {{brand}}",
+    "submit": "Sukurti paskyrą",
+    "invalidTitle": "Ši registracijos nuoroda nebegalioja",
+    "invalid": "Paprašykite prekės ženklo naujos nuorodos arba prašykite prieigos žemiau."
   }
 }

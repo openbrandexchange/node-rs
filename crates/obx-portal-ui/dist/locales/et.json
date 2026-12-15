@@ -1170,6 +1170,12 @@
       "allCount": "Kõik kollektsioonid ({{count}})",
       "otherSeason": "Muu",
       "videoBadge": "Sisaldab videot"
+    },
+    "media": {
+      "film": "Kampaaniafilm",
+      "reels": "Reels",
+      "stills": "Kampaaniapildid",
+      "play": "Esita"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Kataloog, Exceli import, juurdepääs edasimüüjate kaupa, statistika",
     "refused": "Demos pole see võimalik.",
     "api": "Ainult lugemiseks API-võti arendajatele"
+  },
+  "join": {
+    "title": "Loo konto: {{brand}}",
+    "submit": "Loo konto",
+    "invalidTitle": "See liitumislink ei kehti enam",
+    "invalid": "Küsi brändilt uut linki või taotle juurdepääsu allpool."
   }
 }

@@ -1201,6 +1201,12 @@
       "allCount": "Tutte le collezioni ({{count}})",
       "otherSeason": "Altre",
       "videoBadge": "Include video"
+    },
+    "media": {
+      "film": "Video campagna",
+      "reels": "Reels",
+      "stills": "Immagini campagna",
+      "play": "Riproduci"
     }
   },
   "enum": {
@@ -1658,5 +1664,11 @@
     "asBrandHint": "Catalogo, importazione Excel, accesso per rivenditore, statistiche",
     "refused": "Non è possibile nella demo.",
     "api": "Chiave API di sola lettura per sviluppatori"
+  },
+  "join": {
+    "title": "Crea il tuo account su {{brand}}",
+    "submit": "Crea account",
+    "invalidTitle": "Questo link di registrazione non è più valido",
+    "invalid": "Chiedi un nuovo link al marchio oppure richiedi l’accesso qui sotto."
   }
 }
