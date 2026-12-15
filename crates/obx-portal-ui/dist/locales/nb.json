@@ -1170,6 +1170,12 @@
       "allCount": "Alle kolleksjoner ({{count}})",
       "otherSeason": "Øvrige",
       "videoBadge": "Inneholder video"
+    },
+    "media": {
+      "film": "Kampanjefilm",
+      "reels": "Reels",
+      "stills": "Kampanjebilder",
+      "play": "Spill av"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Katalog, Excel-import, tilgang per forhandler, statistikk",
     "refused": "Dette er ikke mulig i demoen.",
     "api": "Skrivebeskyttet API-nøkkel for utviklere"
+  },
+  "join": {
+    "title": "Opprett konto hos {{brand}}",
+    "submit": "Opprett konto",
+    "invalidTitle": "Denne registreringslenken er ikke lenger gyldig",
+    "invalid": "Be merket om en ny lenke eller be om tilgang nedenfor."
   }
 }

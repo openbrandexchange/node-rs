@@ -1201,6 +1201,12 @@
       "allCount": "Visas kolekcijas ({{count}})",
       "otherSeason": "Citas",
       "videoBadge": "Ietver video"
+    },
+    "media": {
+      "film": "Kampaņas filma",
+      "reels": "Reels",
+      "stills": "Kampaņas attēli",
+      "play": "Atskaņot"
     }
   },
   "enum": {
@@ -1658,5 +1664,11 @@
     "asBrandHint": "Katalogs, Excel imports, piekļuve pa tirgotājiem, statistika",
     "refused": "Demo versijā tas nav iespējams.",
     "api": "Tikai lasāma API atslēga izstrādātājiem"
+  },
+  "join": {
+    "title": "Izveidojiet kontu pie {{brand}}",
+    "submit": "Izveidot kontu",
+    "invalidTitle": "Šī reģistrācijas saite vairs nav derīga",
+    "invalid": "Palūdziet zīmolam jaunu saiti vai pieprasiet piekļuvi zemāk."
   }
 }

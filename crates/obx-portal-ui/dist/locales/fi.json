@@ -1170,6 +1170,12 @@
       "allCount": "Kaikki mallistot ({{count}})",
       "otherSeason": "Muut",
       "videoBadge": "Sisältää videon"
+    },
+    "media": {
+      "film": "Kampanjavideo",
+      "reels": "Reels",
+      "stills": "Kampanjakuvat",
+      "play": "Toista"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Luettelo, Excel-tuonti, pääsy jälleenmyyjittäin, tilastot",
     "refused": "Tämä ei ole mahdollista demossa.",
     "api": "Vain luku -API-avain kehittäjille"
+  },
+  "join": {
+    "title": "Luo tili palveluun {{brand}}",
+    "submit": "Luo tili",
+    "invalidTitle": "Tämä liittymislinkki ei ole enää voimassa",
+    "invalid": "Pyydä brändiltä uusi linkki tai pyydä käyttöoikeutta alta."
   }
 }

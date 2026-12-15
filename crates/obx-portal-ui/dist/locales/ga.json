@@ -1263,6 +1263,12 @@
       "allCount": "Gach bailiúchán ({{count}})",
       "otherSeason": "Eile",
       "videoBadge": "Físeán san áireamh"
+    },
+    "media": {
+      "film": "Scannán feachtais",
+      "reels": "Reels",
+      "stills": "Íomhánna feachtais",
+      "play": "Seinn"
     }
   },
   "enum": {
@@ -1720,5 +1726,11 @@
     "asBrandHint": "Catalóg, iompórtáil Excel, rochtain de réir miondíoltóra, staitisticí",
     "refused": "Ní féidir é seo a dhéanamh sa taispeántas.",
     "api": "Eochair API inléite amháin d'fhorbróirí"
+  },
+  "join": {
+    "title": "Cruthaigh do chuntas ag {{brand}}",
+    "submit": "Cruthaigh cuntas",
+    "invalidTitle": "Níl an nasc clárúcháin seo bailí a thuilleadh",
+    "invalid": "Iarr nasc nua ar an mbranda nó iarr rochtain thíos."
   }
 }

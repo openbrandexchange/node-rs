@@ -1263,6 +1263,12 @@
       "allCount": "Il-kollezzjonijiet kollha ({{count}})",
       "otherSeason": "Oħrajn",
       "videoBadge": "Jinkludi vidjo"
+    },
+    "media": {
+      "film": "Film tal-kampanja",
+      "reels": "Reels",
+      "stills": "Stampi tal-kampanja",
+      "play": "Iddoqq"
     }
   },
   "enum": {
@@ -1720,5 +1726,11 @@
     "asBrandHint": "Katalgu, importazzjoni minn Excel, aċċess għal kull bejjiegħ, statistika",
     "refused": "Dan mhux possibbli fid-demo.",
     "api": "Ċavetta API għall-qari biss għall-iżviluppaturi"
+  },
+  "join": {
+    "title": "Oħloq il-kont tiegħek ma’ {{brand}}",
+    "submit": "Oħloq kont",
+    "invalidTitle": "Din il-ħolqa ta’ reġistrazzjoni m’għadhiex valida",
+    "invalid": "Itlob ħolqa ġdida mingħand il-marka jew itlob aċċess hawn taħt."
   }
 }

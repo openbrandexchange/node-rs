@@ -1232,6 +1232,12 @@
       "allCount": "Všechny kolekce ({{count}})",
       "otherSeason": "Ostatní",
       "videoBadge": "Obsahuje video"
+    },
+    "media": {
+      "film": "Kampaňové video",
+      "reels": "Reels",
+      "stills": "Kampaňové snímky",
+      "play": "Přehrát"
     }
   },
   "enum": {
@@ -1689,5 +1695,11 @@
     "asBrandHint": "Katalog, import z Excelu, přístup podle prodejce, statistiky",
     "refused": "V ukázkové verzi to není možné.",
     "api": "API klíč jen pro čtení pro vývojáře"
+  },
+  "join": {
+    "title": "Vytvořte si účet u {{brand}}",
+    "submit": "Vytvořit účet",
+    "invalidTitle": "Tento registrační odkaz již není platný",
+    "invalid": "Požádejte značku o nový odkaz nebo požádejte o přístup níže."
   }
 }

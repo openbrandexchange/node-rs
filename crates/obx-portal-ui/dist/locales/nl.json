@@ -1170,6 +1170,12 @@
       "allCount": "Alle collecties ({{count}})",
       "otherSeason": "Overig",
       "videoBadge": "Bevat video"
+    },
+    "media": {
+      "film": "Campagnefilm",
+      "reels": "Reels",
+      "stills": "Campagnebeelden",
+      "play": "Afspelen"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Catalogus, Excel-import, toegang per retailer, statistieken",
     "refused": "Dit kan niet in de demo.",
     "api": "Alleen-lezen API-sleutel voor ontwikkelaars"
+  },
+  "join": {
+    "title": "Maak je account bij {{brand}}",
+    "submit": "Account aanmaken",
+    "invalidTitle": "Deze aanmeldlink werkt niet meer",
+    "invalid": "Vraag het merk om een nieuwe link of vraag hieronder toegang aan."
   }
 }

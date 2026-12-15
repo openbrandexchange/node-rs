@@ -1170,6 +1170,12 @@
       "allCount": "Alla kollektioner ({{count}})",
       "otherSeason": "Övriga",
       "videoBadge": "Innehåller video"
+    },
+    "media": {
+      "film": "Kampanjfilm",
+      "reels": "Reels",
+      "stills": "Kampanjbilder",
+      "play": "Spela"
     }
   },
   "enum": {
@@ -1627,5 +1633,11 @@
     "asBrandHint": "Katalog, Excel-import, åtkomst per återförsäljare, statistik",
     "refused": "Det går inte i demon.",
     "api": "Skrivskyddad API-nyckel för utvecklare"
+  },
+  "join": {
+    "title": "Skapa ditt konto hos {{brand}}",
+    "submit": "Skapa konto",
+    "invalidTitle": "Den här registreringslänken gäller inte längre",
+    "invalid": "Be varumärket om en ny länk eller begär åtkomst nedan."
   }
 }

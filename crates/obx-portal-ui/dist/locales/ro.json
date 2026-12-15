@@ -1201,6 +1201,12 @@
       "allCount": "Toate colecțiile ({{count}})",
       "otherSeason": "Altele",
       "videoBadge": "Include video"
+    },
+    "media": {
+      "film": "Film de campanie",
+      "reels": "Reels",
+      "stills": "Imagini de campanie",
+      "play": "Redă"
     }
   },
   "enum": {
@@ -1658,5 +1664,11 @@
     "asBrandHint": "Catalog, import Excel, acces pe comerciant, statistici",
     "refused": "Acest lucru nu este posibil în demo.",
     "api": "Cheie API doar pentru citire pentru dezvoltatori"
+  },
+  "join": {
+    "title": "Creează-ți cont la {{brand}}",
+    "submit": "Creează cont",
+    "invalidTitle": "Acest link de înregistrare nu mai este valabil",
+    "invalid": "Cere mărcii un link nou sau solicită acces mai jos."
   }
 }
