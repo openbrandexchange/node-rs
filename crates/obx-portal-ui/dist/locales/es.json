@@ -1186,12 +1186,21 @@
         "succeeded": "Listo",
         "failed": "Error",
         "expired": "Caducado"
-      }
+      },
+      "largeHint": "Descarga por colección para un archivo zip más pequeño.",
+      "recentOnly": "Solo novedades (últimos 30 días)"
     },
     "excel": "Datos de artículos (Excel)",
     "home": {
       "title": "Página de inicio",
       "contact": "Contacto"
+    },
+    "collections": {
+      "title": "Colecciones",
+      "all": "Todas",
+      "allCount": "Todas las colecciones ({{count}})",
+      "otherSeason": "Otras",
+      "videoBadge": "Incluye vídeo"
     }
   },
   "enum": {

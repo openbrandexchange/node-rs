@@ -1155,12 +1155,21 @@
         "succeeded": "Klar",
         "failed": "Mislyktes",
         "expired": "Utløpt"
-      }
+      },
+      "largeHint": "Last ned per kolleksjon for en mindre zip-fil.",
+      "recentOnly": "Bare nye (siste 30 dager)"
     },
     "excel": "Varedata (Excel)",
     "home": {
       "title": "Startside",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kolleksjoner",
+      "all": "Alle",
+      "allCount": "Alle kolleksjoner ({{count}})",
+      "otherSeason": "Øvrige",
+      "videoBadge": "Inneholder video"
     }
   },
   "enum": {

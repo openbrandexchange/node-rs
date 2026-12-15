@@ -1155,12 +1155,21 @@
         "succeeded": "Klaar",
         "failed": "Mislukt",
         "expired": "Verlopen"
-      }
+      },
+      "largeHint": "Download per collectie voor een kleinere zip.",
+      "recentOnly": "Alleen nieuw (laatste 30 dagen)"
     },
     "excel": "Artikeldata (Excel)",
     "home": {
       "title": "Startpagina",
       "contact": "Contact"
+    },
+    "collections": {
+      "title": "Collecties",
+      "all": "Alle",
+      "allCount": "Alle collecties ({{count}})",
+      "otherSeason": "Overig",
+      "videoBadge": "Bevat video"
     }
   },
   "enum": {

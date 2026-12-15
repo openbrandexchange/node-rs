@@ -1155,12 +1155,21 @@
         "succeeded": "Bereit",
         "failed": "Fehlgeschlagen",
         "expired": "Abgelaufen"
-      }
+      },
+      "largeHint": "Für ein kleineres Zip-Archiv pro Kollektion herunterladen.",
+      "recentOnly": "Nur neue (letzte 30 Tage)"
     },
     "excel": "Artikeldaten (Excel)",
     "home": {
       "title": "Startseite",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kollektionen",
+      "all": "Alle",
+      "allCount": "Alle Kollektionen ({{count}})",
+      "otherSeason": "Weitere",
+      "videoBadge": "Enthält Video"
     }
   },
   "enum": {

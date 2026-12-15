@@ -25,6 +25,8 @@ use axum::response::{IntoResponse, Response};
 use serde::Serialize;
 use serde_json::Value;
 
+pub mod host;
+
 pub use obx_types::{Problem, Result};
 
 /// The largest JSON body read by default.

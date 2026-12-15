@@ -1186,12 +1186,21 @@
         "succeeded": "Gatavs",
         "failed": "Neizdevās",
         "expired": "Beidzies"
-      }
+      },
+      "largeHint": "Mazākam zip failam lejupielādējiet pa kolekcijām.",
+      "recentOnly": "Tikai jaunumi (pēdējās 30 dienas)"
     },
     "excel": "Preču dati (Excel)",
     "home": {
       "title": "Sākumlapa",
       "contact": "Kontakti"
+    },
+    "collections": {
+      "title": "Kolekcijas",
+      "all": "Visas",
+      "allCount": "Visas kolekcijas ({{count}})",
+      "otherSeason": "Citas",
+      "videoBadge": "Ietver video"
     }
   },
   "enum": {

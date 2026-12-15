@@ -1186,12 +1186,21 @@
         "succeeded": "Gata",
         "failed": "Eșuat",
         "expired": "Expirat"
-      }
+      },
+      "largeHint": "Descarcă pe colecții pentru o arhivă zip mai mică.",
+      "recentOnly": "Doar noutăți (ultimele 30 de zile)"
     },
     "excel": "Date despre articole (Excel)",
     "home": {
       "title": "Pagina de start",
       "contact": "Contact"
+    },
+    "collections": {
+      "title": "Colecții",
+      "all": "Toate",
+      "allCount": "Toate colecțiile ({{count}})",
+      "otherSeason": "Altele",
+      "videoBadge": "Include video"
     }
   },
   "enum": {

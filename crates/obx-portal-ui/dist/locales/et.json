@@ -1155,12 +1155,21 @@
         "succeeded": "Valmis",
         "failed": "Ebaõnnestus",
         "expired": "Aegunud"
-      }
+      },
+      "largeHint": "Väiksema zip-faili jaoks laadi alla kollektsioonide kaupa.",
+      "recentOnly": "Ainult uued (viimased 30 päeva)"
     },
     "excel": "Tooteandmed (Excel)",
     "home": {
       "title": "Avaleht",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kollektsioonid",
+      "all": "Kõik",
+      "allCount": "Kõik kollektsioonid ({{count}})",
+      "otherSeason": "Muu",
+      "videoBadge": "Sisaldab videot"
     }
   },
   "enum": {

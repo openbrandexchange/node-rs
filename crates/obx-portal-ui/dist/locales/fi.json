@@ -1155,12 +1155,21 @@
         "succeeded": "Valmis",
         "failed": "Epäonnistui",
         "expired": "Vanhentunut"
-      }
+      },
+      "largeHint": "Lataa mallistoittain pienempää zip-tiedostoa varten.",
+      "recentOnly": "Vain uudet (viimeiset 30 päivää)"
     },
     "excel": "Tuotetiedot (Excel)",
     "home": {
       "title": "Etusivu",
       "contact": "Yhteystiedot"
+    },
+    "collections": {
+      "title": "Mallistot",
+      "all": "Kaikki",
+      "allCount": "Kaikki mallistot ({{count}})",
+      "otherSeason": "Muut",
+      "videoBadge": "Sisältää videon"
     }
   },
   "enum": {

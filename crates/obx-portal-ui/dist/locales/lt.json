@@ -1217,12 +1217,21 @@
         "succeeded": "Paruošta",
         "failed": "Nepavyko",
         "expired": "Nebegalioja"
-      }
+      },
+      "largeHint": "Norėdami mažesnio zip failo, atsisiųskite pagal kolekcijas.",
+      "recentOnly": "Tik nauji (pastarosios 30 dienų)"
     },
     "excel": "Prekių duomenys (Excel)",
     "home": {
       "title": "Pradinis puslapis",
       "contact": "Kontaktai"
+    },
+    "collections": {
+      "title": "Kolekcijos",
+      "all": "Visos",
+      "allCount": "Visos kolekcijos ({{count}})",
+      "otherSeason": "Kitos",
+      "videoBadge": "Yra vaizdo įrašas"
     }
   },
   "enum": {

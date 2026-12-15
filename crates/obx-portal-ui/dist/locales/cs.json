@@ -1217,12 +1217,21 @@
         "succeeded": "Připraveno",
         "failed": "Nezdařilo se",
         "expired": "Vypršelo"
-      }
+      },
+      "largeHint": "Pro menší soubor zip stahujte po jednotlivých kolekcích.",
+      "recentOnly": "Pouze nové (posledních 30 dní)"
     },
     "excel": "Údaje o artiklech (Excel)",
     "home": {
       "title": "Úvodní stránka",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kolekce",
+      "all": "Vše",
+      "allCount": "Všechny kolekce ({{count}})",
+      "otherSeason": "Ostatní",
+      "videoBadge": "Obsahuje video"
     }
   },
   "enum": {

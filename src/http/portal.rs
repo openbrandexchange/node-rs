@@ -375,6 +375,7 @@ pub async fn facets(
 ) -> Res {
     let (v, _) = portal_viewer(&app, &headers, &method).await?;
     let f = Filter::from_query(&query_pairs(&raw));
+    let app_for_url = app.clone();
     let out = app
         .db
         .read(move |c| {
@@ -449,9 +450,39 @@ pub async fn facets(
                     x
                 })
                 .collect::<Vec<_>>();
+            let mut collections = facet(c, &f, &v, "p.collection", "collection")?;
+            let (cw, cargs) = f.sql(&v, "collection");
+            let mut cst = c.prepare(&format!(
+                "SELECT p.collection, MIN(NULLIF(p.season, '')), (SELECT a.id FROM assets a WHERE a.product_id = p.id AND a.visible = 1{ao} LIMIT 1) FROM products p WHERE p.collection != ''{cw} GROUP BY p.collection",
+                ao = crate::catalog::ASSET_ORDER,
+                cw = cw.strip_prefix(" WHERE ").map(|r| format!(" AND {r}")).unwrap_or(cw)
+            ))?;
+            let mut meta: HashMap<String, (Option<String>, Option<String>)> = HashMap::new();
+            for row in cst.query_map(rusqlite::params_from_iter(cargs.iter()), |r| {
+                Ok((
+                    r.get::<_, String>(0)?,
+                    r.get::<_, Option<String>>(1)?,
+                    r.get::<_, Option<String>>(2)?,
+                ))
+            })? {
+                let (col, season, asset_id) = row?;
+                meta.insert(col, (season, asset_id));
+            }
+            let tag = v.tag();
+            for col in collections.iter_mut() {
+                if let Some((season, asset_id)) = col["value"].as_str().and_then(|k| meta.get(k)) {
+                    if let Some(s) = season {
+                        col["season"] = json!(s);
+                    }
+                    if let Some(aid) = asset_id {
+                        let (u, _) = app_for_url.signed_url(&format!("/obx/v1/assets/{aid}/renditions/thumb"), &tag);
+                        col["cover_url"] = json!(u);
+                    }
+                }
+            }
             Ok(json!({"brands": brands, "item_types": facet(c, &f, &v, "p.item_type", "item_type")?,
                 "colors": colors, "seasons": facet(c, &f, &v, "p.season", "season")?,
-                "collections": facet(c, &f, &v, "p.collection", "collection")?,
+                "collections": collections,
                 "target_groups": facet(c, &f, &v, "p.target_group", "target_group")?,
                 "qualifiers": qualifiers}))
         })

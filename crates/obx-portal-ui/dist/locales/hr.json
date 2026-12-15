@@ -1186,12 +1186,21 @@
         "succeeded": "Spremno",
         "failed": "Nije uspjelo",
         "expired": "Isteklo"
-      }
+      },
+      "largeHint": "Preuzmite po kolekciji za manju zip datoteku.",
+      "recentOnly": "Samo novo (zadnjih 30 dana)"
     },
     "excel": "Podaci o artiklima (Excel)",
     "home": {
       "title": "Početna stranica",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kolekcije",
+      "all": "Sve",
+      "allCount": "Sve kolekcije ({{count}})",
+      "otherSeason": "Ostalo",
+      "videoBadge": "Uključuje video"
     }
   },
   "enum": {
