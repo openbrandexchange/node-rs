@@ -1248,12 +1248,21 @@
         "succeeded": "Réidh",
         "failed": "Theip air",
         "expired": "Imithe in éag"
-      }
+      },
+      "largeHint": "Íoslódáil de réir bailiúcháin le haghaidh comhad zip níos lú.",
+      "recentOnly": "Nua amháin (30 lá anuas)"
     },
     "excel": "Sonraí earraí (Excel)",
     "home": {
       "title": "Leathanach tosaigh",
       "contact": "Teagmháil"
+    },
+    "collections": {
+      "title": "Bailiúcháin",
+      "all": "Uile",
+      "allCount": "Gach bailiúchán ({{count}})",
+      "otherSeason": "Eile",
+      "videoBadge": "Físeán san áireamh"
     }
   },
   "enum": {

@@ -1217,12 +1217,21 @@
         "succeeded": "Gotowe",
         "failed": "Niepowodzenie",
         "expired": "Wygasło"
-      }
+      },
+      "largeHint": "Pobierz według kolekcji, aby uzyskać mniejszy plik zip.",
+      "recentOnly": "Tylko nowe (ostatnie 30 dni)"
     },
     "excel": "Dane artykułów (Excel)",
     "home": {
       "title": "Strona startowa",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kolekcje",
+      "all": "Wszystkie",
+      "allCount": "Wszystkie kolekcje ({{count}})",
+      "otherSeason": "Inne",
+      "videoBadge": "Zawiera wideo"
     }
   },
   "enum": {

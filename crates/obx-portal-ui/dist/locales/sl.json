@@ -1217,12 +1217,21 @@
         "succeeded": "Pripravljeno",
         "failed": "Ni uspelo",
         "expired": "Poteklo"
-      }
+      },
+      "largeHint": "Za manjšo datoteko zip prenesite po kolekcijah.",
+      "recentOnly": "Samo novo (zadnjih 30 dni)"
     },
     "excel": "Podatki o artiklih (Excel)",
     "home": {
       "title": "Začetna stran",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kolekcije",
+      "all": "Vse",
+      "allCount": "Vse kolekcije ({{count}})",
+      "otherSeason": "Drugo",
+      "videoBadge": "Vključuje video"
     }
   },
   "enum": {

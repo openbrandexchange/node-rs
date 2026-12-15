@@ -1155,12 +1155,21 @@
         "succeeded": "Klar",
         "failed": "Misslyckades",
         "expired": "Utgången"
-      }
+      },
+      "largeHint": "Ladda ner per kollektion för en mindre zip-fil.",
+      "recentOnly": "Endast nya (senaste 30 dagarna)"
     },
     "excel": "Artikeldata (Excel)",
     "home": {
       "title": "Startsida",
       "contact": "Kontakt"
+    },
+    "collections": {
+      "title": "Kollektioner",
+      "all": "Alla",
+      "allCount": "Alla kollektioner ({{count}})",
+      "otherSeason": "Övriga",
+      "videoBadge": "Innehåller video"
     }
   },
   "enum": {

@@ -1155,12 +1155,21 @@
         "succeeded": "Ready",
         "failed": "Failed",
         "expired": "Expired"
-      }
+      },
+      "largeHint": "Download per collection for a smaller zip.",
+      "recentOnly": "Only new (last 30 days)"
     },
     "excel": "Article data (Excel)",
     "home": {
       "title": "Start page",
       "contact": "Contact"
+    },
+    "collections": {
+      "title": "Collections",
+      "all": "All",
+      "allCount": "All collections ({{count}})",
+      "otherSeason": "Other",
+      "videoBadge": "Includes video"
     }
   },
   "enum": {

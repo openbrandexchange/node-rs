@@ -1248,12 +1248,21 @@
         "succeeded": "Lest",
         "failed": "Ma rnexxiex",
         "expired": "Skada"
-      }
+      },
+      "largeHint": "Niżżel skont il-kollezzjoni għal fajl zip iżgħar.",
+      "recentOnly": "Ġodda biss (l-aħħar 30 jum)"
     },
     "excel": "Dettalji tal-oġġetti (Excel)",
     "home": {
       "title": "Paġna tal-bidu",
       "contact": "Kuntatt"
+    },
+    "collections": {
+      "title": "Kollezzjonijiet",
+      "all": "Kollha",
+      "allCount": "Il-kollezzjonijiet kollha ({{count}})",
+      "otherSeason": "Oħrajn",
+      "videoBadge": "Jinkludi vidjo"
     }
   },
   "enum": {

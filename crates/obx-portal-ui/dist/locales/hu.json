@@ -1155,12 +1155,21 @@
         "succeeded": "Kész",
         "failed": "Sikertelen",
         "expired": "Lejárt"
-      }
+      },
+      "largeHint": "Kisebb zip-fájlhoz töltsd le kollekciónként.",
+      "recentOnly": "Csak újak (elmúlt 30 nap)"
     },
     "excel": "Termékadatok (Excel)",
     "home": {
       "title": "Kezdőoldal",
       "contact": "Kapcsolat"
+    },
+    "collections": {
+      "title": "Kollekciók",
+      "all": "Mind",
+      "allCount": "Összes kollekció ({{count}})",
+      "otherSeason": "Egyéb",
+      "videoBadge": "Videót tartalmaz"
     }
   },
   "enum": {
