@@ -225,7 +225,7 @@ test('the retailer downloads a product zip, the article data and a whole-catalog
   await expect(page).toHaveURL(/\/downloads/)
   await expect(page.getByText('Ready').first()).toBeVisible({ timeout: 60_000 })
   download = page.waitForEvent('download')
-  await page.getByRole('main').getByRole('button', { name: 'Download', exact: true }).first().click()
+  await page.getByRole('main').getByRole('link', { name: 'Download', exact: true }).first().click()
   expect((await download).suggestedFilename()).toMatch(/\.zip$/)
   await page.screenshot({ path: 'screenshots/11-downloads.png', fullPage: true })
   expect(problems).toEqual([])
