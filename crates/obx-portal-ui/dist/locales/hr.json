@@ -70,7 +70,9 @@
     "itemSubtype": "Podvrsta",
     "animalOrigin": "Netekstilni dijelovi životinjskog podrijetla",
     "secondSize": "Druga veličina",
-    "variantId": "ID varijante"
+    "variantId": "ID varijante",
+    "showPassword": "Prikaži lozinku",
+    "hidePassword": "Sakrij lozinku"
   },
   "validate": {
     "required": "Ispunite ovo polje.",
@@ -168,7 +170,10 @@
     "backToLogin": "Natrag na prijavu",
     "resetTitle": "Postavite novu lozinku",
     "resetIntro": "Odaberite lozinku koju ne koristite nigdje drugdje.",
-    "resetSubmit": "Spremi lozinku i prijavi se"
+    "resetSubmit": "Spremi lozinku i prijavi se",
+    "tryAnotherEmail": "Pokušaj s drugom adresom e-pošte",
+    "resetInvalidTitle": "Ova poveznica više ne radi",
+    "requestNewLink": "Zatraži novu poveznicu"
   },
   "invite": {
     "title": "Dobro došli",

@@ -70,7 +70,9 @@
     "itemSubtype": "Вид",
     "animalOrigin": "Нетекстилни части от животински произход",
     "secondSize": "Втори размер",
-    "variantId": "ID на вариант"
+    "variantId": "ID на вариант",
+    "showPassword": "Покажи паролата",
+    "hidePassword": "Скрий паролата"
   },
   "validate": {
     "required": "Моля, попълнете това поле.",
@@ -168,7 +170,10 @@
     "backToLogin": "Обратно към входа",
     "resetTitle": "Задайте нова парола",
     "resetIntro": "Изберете парола, която не използвате никъде другаде.",
-    "resetSubmit": "Запази паролата и влез"
+    "resetSubmit": "Запази паролата и влез",
+    "tryAnotherEmail": "Опитай друг имейл адрес",
+    "resetInvalidTitle": "Тази връзка вече не работи",
+    "requestNewLink": "Заяви нова връзка"
   },
   "invite": {
     "title": "Добре дошли",

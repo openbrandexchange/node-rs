@@ -70,7 +70,9 @@
     "itemSubtype": "Rūšis",
     "animalOrigin": "Netekstilinės gyvūninės kilmės dalys",
     "secondSize": "Antras dydis",
-    "variantId": "Varianto ID"
+    "variantId": "Varianto ID",
+    "showPassword": "Rodyti slaptažodį",
+    "hidePassword": "Slėpti slaptažodį"
   },
   "validate": {
     "required": "Užpildykite šį lauką.",
@@ -168,7 +170,10 @@
     "backToLogin": "Grįžti į prisijungimą",
     "resetTitle": "Nustatykite naują slaptažodį",
     "resetIntro": "Pasirinkite slaptažodį, kurio niekur kitur nenaudojate.",
-    "resetSubmit": "Išsaugoti slaptažodį ir prisijungti"
+    "resetSubmit": "Išsaugoti slaptažodį ir prisijungti",
+    "tryAnotherEmail": "Bandyti kitą el. pašto adresą",
+    "resetInvalidTitle": "Ši nuoroda nebeveikia",
+    "requestNewLink": "Prašyti naujos nuorodos"
   },
   "invite": {
     "title": "Sveiki atvykę",

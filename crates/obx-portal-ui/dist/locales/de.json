@@ -70,7 +70,9 @@
     "itemSubtype": "Art",
     "animalOrigin": "Nichttextile Teile tierischen Ursprungs",
     "secondSize": "Zweite Größe",
-    "variantId": "Varianten-ID"
+    "variantId": "Varianten-ID",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort ausblenden"
   },
   "validate": {
     "required": "Bitte ausfüllen.",
@@ -168,7 +170,10 @@
     "backToLogin": "Zurück zur Anmeldung",
     "resetTitle": "Neues Passwort wählen",
     "resetIntro": "Wählen Sie ein Passwort, das Sie nirgendwo sonst verwenden.",
-    "resetSubmit": "Passwort speichern und anmelden"
+    "resetSubmit": "Passwort speichern und anmelden",
+    "tryAnotherEmail": "Andere E-Mail-Adresse versuchen",
+    "resetInvalidTitle": "Dieser Link funktioniert nicht mehr",
+    "requestNewLink": "Neuen Link anfordern"
   },
   "invite": {
     "title": "Willkommen",

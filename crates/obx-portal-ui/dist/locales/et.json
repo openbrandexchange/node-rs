@@ -70,7 +70,9 @@
     "itemSubtype": "Alaliik",
     "animalOrigin": "Loomset päritolu mittetekstiilosad",
     "secondSize": "Teine suurus",
-    "variantId": "Variandi ID"
+    "variantId": "Variandi ID",
+    "showPassword": "Näita parooli",
+    "hidePassword": "Peida parool"
   },
   "validate": {
     "required": "Palun täitke see väli.",
@@ -168,7 +170,10 @@
     "backToLogin": "Tagasi sisselogimise juurde",
     "resetTitle": "Valige uus parool",
     "resetIntro": "Valige parool, mida te mujal ei kasuta.",
-    "resetSubmit": "Salvesta parool ja logi sisse"
+    "resetSubmit": "Salvesta parool ja logi sisse",
+    "tryAnotherEmail": "Proovi teist e-posti aadressi",
+    "resetInvalidTitle": "See link enam ei tööta",
+    "requestNewLink": "Küsi uus link"
   },
   "invite": {
     "title": "Tere tulemast",

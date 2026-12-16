@@ -70,7 +70,9 @@
     "itemSubtype": "Tip",
     "animalOrigin": "Părți netextile de origine animală",
     "secondSize": "A doua mărime",
-    "variantId": "ID variantă"
+    "variantId": "ID variantă",
+    "showPassword": "Arată parola",
+    "hidePassword": "Ascunde parola"
   },
   "validate": {
     "required": "Completați acest câmp.",
@@ -168,7 +170,10 @@
     "backToLogin": "Înapoi la conectare",
     "resetTitle": "Setați o parolă nouă",
     "resetIntro": "Alegeți o parolă pe care nu o folosiți în altă parte.",
-    "resetSubmit": "Salvează parola și conectează-te"
+    "resetSubmit": "Salvează parola și conectează-te",
+    "tryAnotherEmail": "Încearcă altă adresă de e-mail",
+    "resetInvalidTitle": "Acest link nu mai funcționează",
+    "requestNewLink": "Solicită un link nou"
   },
   "invite": {
     "title": "Bun venit",

@@ -70,7 +70,9 @@
     "itemSubtype": "Sort",
     "animalOrigin": "Delar av animaliskt ursprung som inte är textilier",
     "secondSize": "Andra storlek",
-    "variantId": "Variant-ID"
+    "variantId": "Variant-ID",
+    "showPassword": "Visa lösenord",
+    "hidePassword": "Dölj lösenord"
   },
   "validate": {
     "required": "Fyll i detta.",
@@ -168,7 +170,10 @@
     "backToLogin": "Tillbaka till inloggningen",
     "resetTitle": "Välj ett nytt lösenord",
     "resetIntro": "Välj ett lösenord som du inte använder någon annanstans.",
-    "resetSubmit": "Spara lösenordet och logga in"
+    "resetSubmit": "Spara lösenordet och logga in",
+    "tryAnotherEmail": "Prova en annan e-postadress",
+    "resetInvalidTitle": "Den här länken fungerar inte längre",
+    "requestNewLink": "Begär en ny länk"
   },
   "invite": {
     "title": "Välkommen",

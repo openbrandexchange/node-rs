@@ -70,7 +70,9 @@
     "itemSubtype": "Alatyyppi",
     "animalOrigin": "Eläinperäiset muut kuin tekstiiliosat",
     "secondSize": "Toinen koko",
-    "variantId": "Variantin tunnus"
+    "variantId": "Variantin tunnus",
+    "showPassword": "Näytä salasana",
+    "hidePassword": "Piilota salasana"
   },
   "validate": {
     "required": "Täytä tämä kenttä.",
@@ -168,7 +170,10 @@
     "backToLogin": "Takaisin kirjautumiseen",
     "resetTitle": "Valitse uusi salasana",
     "resetIntro": "Valitse salasana, jota et käytä missään muualla.",
-    "resetSubmit": "Tallenna salasana ja kirjaudu"
+    "resetSubmit": "Tallenna salasana ja kirjaudu",
+    "tryAnotherEmail": "Kokeile toista sähköpostiosoitetta",
+    "resetInvalidTitle": "Tämä linkki ei enää toimi",
+    "requestNewLink": "Pyydä uusi linkki"
   },
   "invite": {
     "title": "Tervetuloa",

@@ -70,7 +70,9 @@
     "itemSubtype": "Sottotip",
     "animalOrigin": "Partijiet mhux tessili ta’ oriġini mill-annimali",
     "secondSize": "It-tieni daqs",
-    "variantId": "ID tal-varjant"
+    "variantId": "ID tal-varjant",
+    "showPassword": "Uri l-password",
+    "hidePassword": "Aħbi l-password"
   },
   "validate": {
     "required": "Jekk jogħġbok imla dan il-qasam.",
@@ -168,7 +170,10 @@
     "backToLogin": "Lura għad-dħul",
     "resetTitle": "Issettja password ġdida",
     "resetIntro": "Agħżel password li ma tużax x’imkien ieħor.",
-    "resetSubmit": "Issejvja l-password u idħol"
+    "resetSubmit": "Issejvja l-password u idħol",
+    "tryAnotherEmail": "Ipprova indirizz elettroniku ieħor",
+    "resetInvalidTitle": "Din il-ħolqa m'għadhiex taħdem",
+    "requestNewLink": "Itlob ħolqa ġdida"
   },
   "invite": {
     "title": "Merħba",

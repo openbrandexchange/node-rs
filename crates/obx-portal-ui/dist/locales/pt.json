@@ -70,7 +70,9 @@
     "itemSubtype": "Tipo",
     "animalOrigin": "Partes não têxteis de origem animal",
     "secondSize": "Segundo tamanho",
-    "variantId": "ID da variante"
+    "variantId": "ID da variante",
+    "showPassword": "Mostrar palavra-passe",
+    "hidePassword": "Ocultar palavra-passe"
   },
   "validate": {
     "required": "Preencha este campo.",
@@ -168,7 +170,10 @@
     "backToLogin": "Voltar ao início de sessão",
     "resetTitle": "Escolha uma nova palavra-passe",
     "resetIntro": "Escolha uma palavra-passe que não use em mais nenhum lado.",
-    "resetSubmit": "Guardar e iniciar sessão"
+    "resetSubmit": "Guardar e iniciar sessão",
+    "tryAnotherEmail": "Experimentar outro endereço de e-mail",
+    "resetInvalidTitle": "Esta ligação já não funciona",
+    "requestNewLink": "Pedir uma nova ligação"
   },
   "invite": {
     "title": "Bem-vindo",

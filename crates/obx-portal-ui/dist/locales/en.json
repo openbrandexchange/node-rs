@@ -70,7 +70,9 @@
     "itemSubtype": "Kind",
     "animalOrigin": "Non-textile parts of animal origin",
     "secondSize": "Second size",
-    "variantId": "Variant ID"
+    "variantId": "Variant ID",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
   },
   "validate": {
     "required": "Please fill this in.",
@@ -168,7 +170,10 @@
     "backToLogin": "Back to log in",
     "resetTitle": "Choose a new password",
     "resetIntro": "Choose a password you don't use anywhere else.",
-    "resetSubmit": "Save password and log in"
+    "resetSubmit": "Save password and log in",
+    "tryAnotherEmail": "Try another email address",
+    "resetInvalidTitle": "This link no longer works",
+    "requestNewLink": "Request a new link"
   },
   "invite": {
     "title": "Welcome",

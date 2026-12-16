@@ -70,7 +70,9 @@
     "itemSubtype": "Rodzaj",
     "animalOrigin": "Nietekstylne części pochodzenia zwierzęcego",
     "secondSize": "Drugi rozmiar",
-    "variantId": "ID wariantu"
+    "variantId": "ID wariantu",
+    "showPassword": "Pokaż hasło",
+    "hidePassword": "Ukryj hasło"
   },
   "validate": {
     "required": "Uzupełnij to pole.",
@@ -168,7 +170,10 @@
     "backToLogin": "Wróć do logowania",
     "resetTitle": "Ustaw nowe hasło",
     "resetIntro": "Wybierz hasło, którego nie używasz nigdzie indziej.",
-    "resetSubmit": "Zapisz hasło i zaloguj się"
+    "resetSubmit": "Zapisz hasło i zaloguj się",
+    "tryAnotherEmail": "Wypróbuj inny adres e-mail",
+    "resetInvalidTitle": "Ten link już nie działa",
+    "requestNewLink": "Poproś o nowy link"
   },
   "invite": {
     "title": "Witamy",
