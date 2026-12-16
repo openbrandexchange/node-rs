@@ -130,7 +130,8 @@
     "invite_invalid": "See link ei kehti enam. Küsige uut.",
     "not_implemented": "Portaal ei toeta seda veel.",
     "internal_error": "Serveris läks midagi valesti. Proovige hiljem uuesti.",
-    "service_unavailable": "Portaal on hõivatud või hoolduses. Proovige varsti uuesti."
+    "service_unavailable": "Portaal on hõivatud või hoolduses. Proovige varsti uuesti.",
+    "email_in_use": "Selle e-posti aadressiga konto on juba olemas. Logi sisse või vali Unustasid parooli."
   },
   "importErrors": {
     "invalid_gtin": "Vigane EAN",

@@ -130,7 +130,8 @@
     "invite_invalid": "Ši nuoroda nebegalioja. Paprašykite naujos.",
     "not_implemented": "Šis portalas to dar nepalaiko.",
     "internal_error": "Serveryje įvyko klaida. Bandykite vėliau.",
-    "service_unavailable": "Portalas perkrautas arba vykdoma priežiūra. Bandykite po akimirkos."
+    "service_unavailable": "Portalas perkrautas arba vykdoma priežiūra. Bandykite po akimirkos.",
+    "email_in_use": "Šis el. pašto adresas jau turi paskyrą. Prisijunkite arba pasirinkite Pamiršote slaptažodį."
   },
   "importErrors": {
     "invalid_gtin": "Negaliojantis EAN",

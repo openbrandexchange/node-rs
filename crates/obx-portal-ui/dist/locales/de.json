@@ -130,7 +130,8 @@
     "invite_invalid": "Dieser Link ist nicht mehr gültig. Fordern Sie einen neuen an.",
     "not_implemented": "Dieses Portal unterstützt das noch nicht.",
     "internal_error": "Auf dem Server ist etwas schiefgelaufen. Bitte versuchen Sie es später erneut.",
-    "service_unavailable": "Das Portal ist ausgelastet oder wird gewartet. Bitte versuchen Sie es gleich noch einmal."
+    "service_unavailable": "Das Portal ist ausgelastet oder wird gewartet. Bitte versuchen Sie es gleich noch einmal.",
+    "email_in_use": "Für diese E-Mail-Adresse gibt es bereits ein Konto. Melden Sie sich an oder wählen Sie Passwort vergessen."
   },
   "importErrors": {
     "invalid_gtin": "Ungültige EAN",

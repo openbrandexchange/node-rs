@@ -130,7 +130,8 @@
     "invite_invalid": "Ce lien n'est plus valide. Demandez-en un nouveau.",
     "not_implemented": "Cet espace ne prend pas encore cela en charge.",
     "internal_error": "Une erreur s'est produite sur le serveur. Veuillez réessayer plus tard.",
-    "service_unavailable": "L'espace est surchargé ou en maintenance. Veuillez réessayer dans un instant."
+    "service_unavailable": "L'espace est surchargé ou en maintenance. Veuillez réessayer dans un instant.",
+    "email_in_use": "Cette adresse e-mail possède déjà un compte. Connectez-vous ou choisissez Mot de passe oublié."
   },
   "importErrors": {
     "invalid_gtin": "EAN non valide",

@@ -130,7 +130,8 @@
     "invite_invalid": "Tento odkaz už neplatí. Požiadajte o nový.",
     "not_implemented": "Tento portál to zatiaľ nepodporuje.",
     "internal_error": "Na serveri sa vyskytla chyba. Skúste to neskôr.",
-    "service_unavailable": "Portál je preťažený alebo v údržbe. Skúste to o chvíľu."
+    "service_unavailable": "Portál je preťažený alebo v údržbe. Skúste to o chvíľu.",
+    "email_in_use": "Pre túto e-mailovú adresu už účet existuje. Prihláste sa alebo zvoľte Zabudnuté heslo."
   },
   "importErrors": {
     "invalid_gtin": "Neplatný EAN",

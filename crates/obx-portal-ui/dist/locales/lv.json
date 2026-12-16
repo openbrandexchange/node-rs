@@ -130,7 +130,8 @@
     "invite_invalid": "Šī saite vairs nav derīga. Pieprasiet jaunu.",
     "not_implemented": "Šis portāls to vēl neatbalsta.",
     "internal_error": "Serverī radās kļūda. Mēģiniet vēlāk.",
-    "service_unavailable": "Portāls ir pārslogots vai notiek apkope. Mēģiniet pēc brīža."
+    "service_unavailable": "Portāls ir pārslogots vai notiek apkope. Mēģiniet pēc brīža.",
+    "email_in_use": "Šai e-pasta adresei jau ir konts. Piesakieties vai izvēlieties Aizmirsāt paroli."
   },
   "importErrors": {
     "invalid_gtin": "Nederīgs EAN",

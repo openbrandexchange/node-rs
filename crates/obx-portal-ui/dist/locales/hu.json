@@ -130,7 +130,8 @@
     "invite_invalid": "Ez a hivatkozás már nem érvényes. Kérjen újat.",
     "not_implemented": "Ez a portál ezt még nem támogatja.",
     "internal_error": "Hiba történt a szerveren. Próbálja később.",
-    "service_unavailable": "A portál túlterhelt vagy karbantartás alatt áll. Próbálja kicsit később."
+    "service_unavailable": "A portál túlterhelt vagy karbantartás alatt áll. Próbálja kicsit később.",
+    "email_in_use": "Ehhez az e-mail-címhez már tartozik fiók. Jelentkezzen be, vagy válassza az Elfelejtett jelszó lehetőséget."
   },
   "importErrors": {
     "invalid_gtin": "Érvénytelen EAN",

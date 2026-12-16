@@ -130,7 +130,8 @@
     "invite_invalid": "Níl an nasc seo bailí a thuilleadh. Iarr ceann nua.",
     "not_implemented": "Ní thacaíonn an tairseach seo leis sin fós.",
     "internal_error": "Tharla earráid ar an bhfreastalaí. Bain triail eile as ar ball.",
-    "service_unavailable": "Tá an tairseach róghnóthach nó faoi chothabháil. Bain triail eile as i gceann nóiméid."
+    "service_unavailable": "Tá an tairseach róghnóthach nó faoi chothabháil. Bain triail eile as i gceann nóiméid.",
+    "email_in_use": "Tá cuntas ag an seoladh ríomhphoist seo cheana féin. Logáil isteach nó roghnaigh Pasfhocal dearmadta."
   },
   "importErrors": {
     "invalid_gtin": "EAN neamhbhailí",

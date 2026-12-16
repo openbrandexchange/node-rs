@@ -130,7 +130,8 @@
     "invite_invalid": "Deze link werkt niet meer. Vraag om een nieuwe.",
     "not_implemented": "Deze beeldbank ondersteunt dat nog niet.",
     "internal_error": "Er ging iets mis op de server. Probeer het later opnieuw.",
-    "service_unavailable": "De beeldbank is druk of in onderhoud. Probeer het zo opnieuw."
+    "service_unavailable": "De beeldbank is druk of in onderhoud. Probeer het zo opnieuw.",
+    "email_in_use": "Dit e-mailadres heeft al een account. Log in of kies Wachtwoord vergeten."
   },
   "importErrors": {
     "invalid_gtin": "Ongeldige EAN",
