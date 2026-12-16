@@ -70,7 +70,9 @@
     "itemSubtype": "Fochineál",
     "animalOrigin": "Codanna neamhtheicstíle de bhunadh ainmhíoch",
     "secondSize": "An dara méid",
-    "variantId": "Aitheantas an leagain"
+    "variantId": "Aitheantas an leagain",
+    "showPassword": "Taispeáin pasfhocal",
+    "hidePassword": "Folaigh pasfhocal"
   },
   "validate": {
     "required": "Líon isteach an réimse seo, le do thoil.",
@@ -168,7 +170,10 @@
     "backToLogin": "Ar ais chuig logáil isteach",
     "resetTitle": "Socraigh pasfhocal nua",
     "resetIntro": "Roghnaigh pasfhocal nach n-úsáideann tú in aon áit eile.",
-    "resetSubmit": "Sábháil an pasfhocal agus logáil isteach"
+    "resetSubmit": "Sábháil an pasfhocal agus logáil isteach",
+    "tryAnotherEmail": "Bain triail as seoladh ríomhphoist eile",
+    "resetInvalidTitle": "Níl an nasc seo ag obair a thuilleadh",
+    "requestNewLink": "Iarr nasc nua"
   },
   "invite": {
     "title": "Fáilte",

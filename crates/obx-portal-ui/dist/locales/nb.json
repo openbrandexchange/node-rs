@@ -70,7 +70,9 @@
     "itemSubtype": "Type",
     "animalOrigin": "Ikke-tekstile deler av animalsk opprinnelse",
     "secondSize": "Andre størrelse",
-    "variantId": "Variant-ID"
+    "variantId": "Variant-ID",
+    "showPassword": "Vis passord",
+    "hidePassword": "Skjul passord"
   },
   "validate": {
     "required": "Fyll ut dette.",
@@ -168,7 +170,10 @@
     "backToLogin": "Tilbake til innlogging",
     "resetTitle": "Velg et nytt passord",
     "resetIntro": "Velg et passord du ikke bruker noe annet sted.",
-    "resetSubmit": "Lagre passordet og logg inn"
+    "resetSubmit": "Lagre passordet og logg inn",
+    "tryAnotherEmail": "Prøv en annen e-postadresse",
+    "resetInvalidTitle": "Denne lenken virker ikke lenger",
+    "requestNewLink": "Be om en ny lenke"
   },
   "invite": {
     "title": "Velkommen",

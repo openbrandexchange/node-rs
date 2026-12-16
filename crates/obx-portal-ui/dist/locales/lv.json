@@ -70,7 +70,9 @@
     "itemSubtype": "Tips",
     "animalOrigin": "Dzīvnieku izcelsmes netekstila daļas",
     "secondSize": "Otrais izmērs",
-    "variantId": "Varianta ID"
+    "variantId": "Varianta ID",
+    "showPassword": "Rādīt paroli",
+    "hidePassword": "Paslēpt paroli"
   },
   "validate": {
     "required": "Lūdzu, aizpildiet šo lauku.",
@@ -168,7 +170,10 @@
     "backToLogin": "Atpakaļ uz pieteikšanos",
     "resetTitle": "Iestatiet jaunu paroli",
     "resetIntro": "Izvēlieties paroli, ko nekur citur neizmantojat.",
-    "resetSubmit": "Saglabāt paroli un pieteikties"
+    "resetSubmit": "Saglabāt paroli un pieteikties",
+    "tryAnotherEmail": "Mēģināt citu e-pasta adresi",
+    "resetInvalidTitle": "Šī saite vairs nedarbojas",
+    "requestNewLink": "Pieprasīt jaunu saiti"
   },
   "invite": {
     "title": "Laipni lūdzam",

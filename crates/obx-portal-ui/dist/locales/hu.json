@@ -70,7 +70,9 @@
     "itemSubtype": "Altípus",
     "animalOrigin": "Állati eredetű nem textil részek",
     "secondSize": "Második méret",
-    "variantId": "Változatazonosító"
+    "variantId": "Változatazonosító",
+    "showPassword": "Jelszó megjelenítése",
+    "hidePassword": "Jelszó elrejtése"
   },
   "validate": {
     "required": "Kérjük, töltse ki ezt a mezőt.",
@@ -168,7 +170,10 @@
     "backToLogin": "Vissza a bejelentkezéshez",
     "resetTitle": "Új jelszó beállítása",
     "resetIntro": "Olyan jelszót válasszon, amelyet máshol nem használ.",
-    "resetSubmit": "Jelszó mentése és bejelentkezés"
+    "resetSubmit": "Jelszó mentése és bejelentkezés",
+    "tryAnotherEmail": "Próbáljon másik e-mail-címet",
+    "resetInvalidTitle": "Ez a hivatkozás már nem működik",
+    "requestNewLink": "Új hivatkozás kérése"
   },
   "invite": {
     "title": "Üdvözöljük",

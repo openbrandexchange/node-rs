@@ -70,7 +70,9 @@
     "itemSubtype": "Druh",
     "animalOrigin": "Netextilné časti živočíšneho pôvodu",
     "secondSize": "Druhá veľkosť",
-    "variantId": "ID variantu"
+    "variantId": "ID variantu",
+    "showPassword": "Zobraziť heslo",
+    "hidePassword": "Skryť heslo"
   },
   "validate": {
     "required": "Vyplňte, prosím, toto pole.",
@@ -168,7 +170,10 @@
     "backToLogin": "Späť na prihlásenie",
     "resetTitle": "Nastavte nové heslo",
     "resetIntro": "Zvoľte heslo, ktoré nikde inde nepoužívate.",
-    "resetSubmit": "Uložiť heslo a prihlásiť sa"
+    "resetSubmit": "Uložiť heslo a prihlásiť sa",
+    "tryAnotherEmail": "Skúsiť inú e-mailovú adresu",
+    "resetInvalidTitle": "Tento odkaz už nefunguje",
+    "requestNewLink": "Požiadať o nový odkaz"
   },
   "invite": {
     "title": "Vitajte",

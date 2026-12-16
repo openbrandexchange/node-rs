@@ -70,7 +70,9 @@
     "itemSubtype": "Soort",
     "animalOrigin": "Niet-textieldelen van dierlijke oorsprong",
     "secondSize": "Tweede maat",
-    "variantId": "Variant-ID"
+    "variantId": "Variant-ID",
+    "showPassword": "Toon wachtwoord",
+    "hidePassword": "Verberg wachtwoord"
   },
   "validate": {
     "required": "Vul dit in.",
@@ -168,7 +170,10 @@
     "backToLogin": "Terug naar inloggen",
     "resetTitle": "Kies een nieuw wachtwoord",
     "resetIntro": "Kies een wachtwoord dat je nergens anders gebruikt.",
-    "resetSubmit": "Wachtwoord opslaan en inloggen"
+    "resetSubmit": "Wachtwoord opslaan en inloggen",
+    "tryAnotherEmail": "Ander e-mailadres proberen",
+    "resetInvalidTitle": "Deze link werkt niet meer",
+    "requestNewLink": "Nieuwe link aanvragen"
   },
   "invite": {
     "title": "Welkom",

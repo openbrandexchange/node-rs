@@ -70,7 +70,9 @@
     "itemSubtype": "Slags",
     "animalOrigin": "Ikke-tekstildele af animalsk oprindelse",
     "secondSize": "Anden størrelse",
-    "variantId": "Variant-ID"
+    "variantId": "Variant-ID",
+    "showPassword": "Vis adgangskode",
+    "hidePassword": "Skjul adgangskode"
   },
   "validate": {
     "required": "Udfyld venligst feltet.",
@@ -168,7 +170,10 @@
     "backToLogin": "Tilbage til log ind",
     "resetTitle": "Vælg en ny adgangskode",
     "resetIntro": "Vælg en adgangskode, som du ikke bruger andre steder.",
-    "resetSubmit": "Gem adgangskode og log ind"
+    "resetSubmit": "Gem adgangskode og log ind",
+    "tryAnotherEmail": "Prøv en anden e-mailadresse",
+    "resetInvalidTitle": "Dette link virker ikke længere",
+    "requestNewLink": "Anmod om et nyt link"
   },
   "invite": {
     "title": "Velkommen",
