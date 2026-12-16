@@ -122,7 +122,8 @@ async function inviteLink(email: string): Promise<string> {
 }
 
 test('the invited retailer sets a password, browses, pastes EANs and downloads a zip', async ({ page }) => {
-  const problems = watch(page)
+  // admin-ui probes order-lookup first and falls back to gtin-lookup on nodes without it.
+  const problems = watch(page, [/^POST \/admin\/api\/portal\/order-lookup 404$/])
   const link = await inviteLink(retailer.email)
   await page.goto(new URL(link).pathname)
   await expect(page.getByRole('heading', { name: 'Welcome' })).toBeVisible()
@@ -139,11 +140,11 @@ test('the invited retailer sets a password, browses, pastes EANs and downloads a
   await expect(page.getByRole('heading', { name: 'Sizes and EANs' })).toBeVisible()
   await page.screenshot({ path: 'screenshots/06-product.png' })
 
-  await page.getByRole('link', { name: 'EAN list' }).first().click()
-  await page.getByLabel('EANs', { exact: true }).fill('2000100101018\n2000100101025\n2000100201015\n9999999999994\nabc')
-  await page.getByRole('button', { name: 'Find articles' }).click()
-  await expect(page.getByText(/found/).first()).toBeVisible()
-  await expect(page.getByText('1 not found')).toBeVisible()
+  await page.getByRole('link', { name: 'Order', exact: true }).first().click()
+  await page.getByLabel('Or paste article numbers, style numbers or EANs', { exact: true }).fill('2000100101018\n2000100101025\n2000100201015\n9999999999994\nabc')
+  await page.getByRole('button', { name: 'Find my order' }).click()
+  await expect(page.getByText('Ready to download')).toBeVisible()
+  await expect(page.getByText('Not recognised')).toBeVisible()
   await page.screenshot({ path: 'screenshots/07-ean.png', fullPage: true })
   await page.getByRole('button', { name: /Add \d+ articles? to selection/ }).click()
   await page.getByRole('link', { name: 'Selection' }).first().click()
