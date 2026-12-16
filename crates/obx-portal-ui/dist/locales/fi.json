@@ -130,7 +130,8 @@
     "invite_invalid": "Linkki ei ole enää voimassa. Pyydä uusi.",
     "not_implemented": "Portaali ei vielä tue tätä.",
     "internal_error": "Palvelimella tapahtui virhe. Yritä myöhemmin uudelleen.",
-    "service_unavailable": "Portaali on ruuhkautunut tai huollossa. Yritä hetken kuluttua uudelleen."
+    "service_unavailable": "Portaali on ruuhkautunut tai huollossa. Yritä hetken kuluttua uudelleen.",
+    "email_in_use": "Tällä sähköpostiosoitteella on jo tili. Kirjaudu sisään tai valitse Unohditko salasanan."
   },
   "importErrors": {
     "invalid_gtin": "Virheellinen EAN",

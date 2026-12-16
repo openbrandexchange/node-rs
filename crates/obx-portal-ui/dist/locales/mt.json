@@ -130,7 +130,8 @@
     "invite_invalid": "Din il-link m’għadhiex valida. Itlob waħda ġdida.",
     "not_implemented": "Dan il-portal għadu ma jappoġġjax dan.",
     "internal_error": "Seħħ żball fis-server. Erġa’ pprova aktar tard.",
-    "service_unavailable": "Il-portal huwa mgħobbi żżejjed jew qed issirlu manutenzjoni. Erġa’ pprova ftit wara."
+    "service_unavailable": "Il-portal huwa mgħobbi żżejjed jew qed issirlu manutenzjoni. Erġa’ pprova ftit wara.",
+    "email_in_use": "Dan l-indirizz elettroniku diġà għandu kont. Idħol jew agħżel Insejt il-password."
   },
   "importErrors": {
     "invalid_gtin": "EAN mhux validu",

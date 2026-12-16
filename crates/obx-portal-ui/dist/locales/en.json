@@ -130,7 +130,8 @@
     "invite_invalid": "This link is no longer valid. Ask for a new one.",
     "not_implemented": "This portal does not support that yet.",
     "internal_error": "Something went wrong on the server. Please try again later.",
-    "service_unavailable": "The portal is busy or under maintenance. Please try again shortly."
+    "service_unavailable": "The portal is busy or under maintenance. Please try again shortly.",
+    "email_in_use": "This email address already has an account. Log in or choose Forgot your password."
   },
   "importErrors": {
     "invalid_gtin": "Invalid EAN",

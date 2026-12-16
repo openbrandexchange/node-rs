@@ -130,7 +130,8 @@
     "invite_invalid": "Questo link non è più valido. Chiedine uno nuovo.",
     "not_implemented": "Quest'area non lo supporta ancora.",
     "internal_error": "Qualcosa è andato storto sul server. Riprova più tardi.",
-    "service_unavailable": "L'area è occupata o in manutenzione. Riprova tra poco."
+    "service_unavailable": "L'area è occupata o in manutenzione. Riprova tra poco.",
+    "email_in_use": "Questo indirizzo e-mail ha già un account. Accedi o scegli Password dimenticata."
   },
   "importErrors": {
     "invalid_gtin": "EAN non valido",

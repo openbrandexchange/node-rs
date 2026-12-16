@@ -130,7 +130,8 @@
     "invite_invalid": "Este enlace ya no es válido. Pide uno nuevo.",
     "not_implemented": "Este portal todavía no admite esto.",
     "internal_error": "Algo ha fallado en el servidor. Inténtalo más tarde.",
-    "service_unavailable": "El portal está ocupado o en mantenimiento. Inténtalo de nuevo en un momento."
+    "service_unavailable": "El portal está ocupado o en mantenimiento. Inténtalo de nuevo en un momento.",
+    "email_in_use": "Esta dirección de correo ya tiene una cuenta. Inicia sesión o elige ¿Olvidaste tu contraseña?."
   },
   "importErrors": {
     "invalid_gtin": "EAN no válido",

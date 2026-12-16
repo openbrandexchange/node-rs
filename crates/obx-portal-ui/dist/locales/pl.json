@@ -130,7 +130,8 @@
     "invite_invalid": "Ten link już nie działa. Poproś o nowy.",
     "not_implemented": "Ten portal jeszcze tego nie obsługuje.",
     "internal_error": "Wystąpił błąd serwera. Spróbuj ponownie później.",
-    "service_unavailable": "Portal jest przeciążony lub w trakcie prac. Spróbuj ponownie za chwilę."
+    "service_unavailable": "Portal jest przeciążony lub w trakcie prac. Spróbuj ponownie za chwilę.",
+    "email_in_use": "Dla tego adresu e-mail istnieje już konto. Zaloguj się lub wybierz Nie pamiętasz hasła."
   },
   "importErrors": {
     "invalid_gtin": "Nieprawidłowy EAN",

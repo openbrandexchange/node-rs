@@ -130,7 +130,8 @@
     "invite_invalid": "Linket virker ikke længere. Bed om et nyt.",
     "not_implemented": "Portalen understøtter ikke dette endnu.",
     "internal_error": "Noget gik galt på serveren. Prøv igen senere.",
-    "service_unavailable": "Portalen er optaget eller under vedligeholdelse. Prøv igen om lidt."
+    "service_unavailable": "Portalen er optaget eller under vedligeholdelse. Prøv igen om lidt.",
+    "email_in_use": "Denne e-mailadresse har allerede en konto. Log ind eller vælg Glemt adgangskode."
   },
   "importErrors": {
     "invalid_gtin": "Ugyldig EAN",

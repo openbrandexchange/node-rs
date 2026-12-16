@@ -130,7 +130,8 @@
     "invite_invalid": "Ta povezava ne velja več. Zaprosite za novo.",
     "not_implemented": "Ta portal tega še ne podpira.",
     "internal_error": "Na strežniku je prišlo do napake. Poskusite pozneje.",
-    "service_unavailable": "Portal je preobremenjen ali v vzdrževanju. Poskusite čez nekaj trenutkov."
+    "service_unavailable": "Portal je preobremenjen ali v vzdrževanju. Poskusite čez nekaj trenutkov.",
+    "email_in_use": "Ta e-poštni naslov že ima račun. Prijavite se ali izberite Pozabljeno geslo."
   },
   "importErrors": {
     "invalid_gtin": "Neveljaven EAN",

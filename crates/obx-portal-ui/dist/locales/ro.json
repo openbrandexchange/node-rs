@@ -130,7 +130,8 @@
     "invite_invalid": "Acest link nu mai este valabil. Solicitați unul nou.",
     "not_implemented": "Acest portal nu acceptă încă această funcție.",
     "internal_error": "A apărut o eroare pe server. Încercați mai târziu.",
-    "service_unavailable": "Portalul este supraîncărcat sau în mentenanță. Încercați peste câteva momente."
+    "service_unavailable": "Portalul este supraîncărcat sau în mentenanță. Încercați peste câteva momente.",
+    "email_in_use": "Această adresă de e-mail are deja un cont. Conectează-te sau alege Ai uitat parola."
   },
   "importErrors": {
     "invalid_gtin": "EAN nevalid",

@@ -130,7 +130,8 @@
     "invite_invalid": "Lenken virker ikke lenger. Be om en ny.",
     "not_implemented": "Portalen støtter ikke dette ennå.",
     "internal_error": "Noe gikk galt på serveren. Prøv igjen senere.",
-    "service_unavailable": "Portalen er opptatt eller under vedlikehold. Prøv igjen om litt."
+    "service_unavailable": "Portalen er opptatt eller under vedlikehold. Prøv igjen om litt.",
+    "email_in_use": "Denne e-postadressen har allerede en konto. Logg inn eller velg Glemt passord."
   },
   "importErrors": {
     "invalid_gtin": "Ugyldig EAN",
