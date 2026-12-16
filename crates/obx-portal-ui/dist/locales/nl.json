@@ -976,14 +976,14 @@
     "nav": {
       "label": "Menu van de beeldbank",
       "catalog": "Catalogus",
-      "ean": "EAN-lijst",
+      "ean": "Bestelling",
       "selection": "Selectie",
       "downloads": "Downloads",
       "account": "Account",
       "home": "Start"
     },
     "preview": {
-      "banner": "Je bekijkt de beeldbank zoals je retailers hem zien. Je downloads hier worden niet meegeteld.",
+      "banner": "Je bekijkt het merkportaal zoals je retailers het zien. Je downloads hier worden niet meegeteld.",
       "back": "Terug naar beheer"
     },
     "footer": {
@@ -1113,46 +1113,44 @@
       "unavailable": "Niet meer beschikbaar"
     },
     "ean": {
-      "title": "EAN-lijst",
-      "intro": "Plak EAN's uit een bestelling, een spreadsheet of een e-mail. We zoeken de bijbehorende artikelen en laten zien welke codes we niet hebben.",
-      "label": "EAN's",
+      "title": "Bestelling downloaden",
+      "intro": "Sleep je bestelling hierheen (PDF, Excel of CSV) of plak artikelnummers, stijlnummers of EAN's. Je krijgt de foto's van precies wat je hebt besteld.",
+      "label": "Of plak artikelnummers, stijlnummers of EAN's",
       "detected_one": "{{count}} code herkend",
       "detected_other": "{{count}} codes herkend",
       "tooMany": "Hooguit {{max}} codes tegelijk.",
-      "submit": "Artikelen zoeken",
+      "submit": "Bestelling zoeken",
       "results": "Resultaten",
-      "matched_one": "{{count}} gevonden",
-      "matched_other": "{{count}} gevonden",
-      "unmatched_one": "{{count}} niet gevonden",
-      "unmatched_other": "{{count}} niet gevonden",
-      "invalid_one": "{{count}} geen geldige code",
-      "invalid_other": "{{count}} geen geldige codes",
       "addAll_one": "{{count}} artikel aan selectie toevoegen",
       "addAll_other": "{{count}} artikelen aan selectie toevoegen",
       "added_one": "{{count}} artikel toegevoegd.",
       "added_other": "{{count}} artikelen toegevoegd.",
       "viewSelection": "Selectie bekijken",
-      "downloadAll": "Beelden van deze artikelen downloaden",
-      "notFoundTitle": "Niet gevonden",
       "notFoundHint": "Niet in de catalogus van dit merk, of niet voor jou beschikbaar.",
       "copyNotFound": "Codes kopiëren",
-      "invalidHint": "Geen 8, 12, 13 of 14 cijfers"
+      "drop": "Sleep je bestelling hierheen of kies een bestand",
+      "dropTypes": "PDF, Excel of CSV",
+      "removeFile": "Bestand verwijderen",
+      "ready": "Klaar om te downloaden",
+      "soon": "Foto's volgen nog",
+      "soonHint": "Het merk kent deze artikelen. De foto's komen met de collectie die erbij staat.",
+      "unknown": "Niet herkend",
+      "download": "Download mijn bestelling"
     },
     "jobs": {
       "title": "Downloads",
       "intro": "Grote downloads worden op de achtergrond klaargemaakt en verschijnen hier zodra ze klaar zijn. Ze blijven 7 dagen beschikbaar.",
       "emptyTitle": "Geen downloads",
-      "empty": "Grote zips die je klaarmaakt vanuit de catalogus, je selectie of een EAN-lijst verschijnen hier.",
+      "empty": "Grote zips die je klaarmaakt vanuit de catalogus, je selectie of een bestelling verschijnen hier.",
       "start": "Zip klaarmaken",
       "started": "We maken je zip klaar. Je kunt gewoon verder werken; je vindt hem onder Downloads.",
       "goToDownloads": "Naar Downloads",
-      "includeCsv": "Artikeldata (CSV) meesturen",
       "progress": "Voortgang",
       "download": "Downloaden",
       "expires": "beschikbaar tot {{date}}",
       "source": {
         "selection": "Selectie",
-        "products": "EAN-lijst",
+        "products": "Bestelling",
         "filter": "Catalogus"
       },
       "status": {
@@ -1181,7 +1179,13 @@
       "film": "Campagnefilm",
       "reels": "Reels",
       "stills": "Campagnebeelden",
-      "play": "Afspelen"
+      "play": "Afspelen",
+      "campaign": "Campagne",
+      "download": "Download campagne",
+      "films_one": "{{count}} film",
+      "films_other": "{{count}} films",
+      "reelCount_one": "{{count}} reel",
+      "reelCount_other": "{{count}} reels"
     }
   },
   "enum": {
