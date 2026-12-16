@@ -222,8 +222,7 @@ test('the retailer downloads a product zip, the article data and a whole-catalog
 
   await page.getByRole('button', { name: 'Download all' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Prepare zip' }).click()
-  await expect(page.getByText(/We're preparing your zip/)).toBeVisible()
-  await page.getByRole('dialog').getByRole('link', { name: 'Go to Downloads' }).click()
+  await expect(page).toHaveURL(/\/downloads/)
   await expect(page.getByText('Ready').first()).toBeVisible({ timeout: 60_000 })
   download = page.waitForEvent('download')
   await page.getByRole('main').getByRole('button', { name: 'Download', exact: true }).first().click()
