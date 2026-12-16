@@ -210,12 +210,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-i18next 25.10.10 (MIT)
+i18next 26.7.2 (MIT)
 https://www.i18next.com
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
-Copyright (c) 2025 i18next
+Copyright (c) 2011-present i18next
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

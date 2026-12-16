@@ -122,7 +122,8 @@ async function inviteLink(email: string): Promise<string> {
 }
 
 test('the invited retailer sets a password, browses, pastes EANs and downloads a zip', async ({ page }) => {
-  const problems = watch(page)
+  // admin-ui probes order-lookup first and falls back to gtin-lookup on nodes without it.
+  const problems = watch(page, [/^POST \/admin\/api\/portal\/order-lookup 404$/])
   const link = await inviteLink(retailer.email)
   await page.goto(new URL(link).pathname)
   await expect(page.getByRole('heading', { name: 'Welcome' })).toBeVisible()
@@ -139,11 +140,11 @@ test('the invited retailer sets a password, browses, pastes EANs and downloads a
   await expect(page.getByRole('heading', { name: 'Sizes and EANs' })).toBeVisible()
   await page.screenshot({ path: 'screenshots/06-product.png' })
 
-  await page.getByRole('link', { name: 'EAN list' }).first().click()
-  await page.getByLabel('EANs', { exact: true }).fill('2000100101018\n2000100101025\n2000100201015\n9999999999994\nabc')
-  await page.getByRole('button', { name: 'Find articles' }).click()
-  await expect(page.getByText(/found/).first()).toBeVisible()
-  await expect(page.getByText('1 not found')).toBeVisible()
+  await page.getByRole('link', { name: 'Order', exact: true }).first().click()
+  await page.getByLabel('Or paste article numbers, style numbers or EANs', { exact: true }).fill('2000100101018\n2000100101025\n2000100201015\n9999999999994\nabc')
+  await page.getByRole('button', { name: 'Find my order' }).click()
+  await expect(page.getByText('Ready to download')).toBeVisible()
+  await expect(page.getByText('Not recognised')).toBeVisible()
   await page.screenshot({ path: 'screenshots/07-ean.png', fullPage: true })
   await page.getByRole('button', { name: /Add \d+ articles? to selection/ }).click()
   await page.getByRole('link', { name: 'Selection' }).first().click()
@@ -221,11 +222,10 @@ test('the retailer downloads a product zip, the article data and a whole-catalog
 
   await page.getByRole('button', { name: 'Download all' }).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Prepare zip' }).click()
-  await expect(page.getByText(/We're preparing your zip/)).toBeVisible()
-  await page.getByRole('dialog').getByRole('link', { name: 'Go to Downloads' }).click()
+  await expect(page).toHaveURL(/\/downloads/)
   await expect(page.getByText('Ready').first()).toBeVisible({ timeout: 60_000 })
   download = page.waitForEvent('download')
-  await page.getByRole('main').getByRole('button', { name: 'Download', exact: true }).first().click()
+  await page.getByRole('main').getByRole('link', { name: 'Download', exact: true }).first().click()
   expect((await download).suggestedFilename()).toMatch(/\.zip$/)
   await page.screenshot({ path: 'screenshots/11-downloads.png', fullPage: true })
   expect(problems).toEqual([])
