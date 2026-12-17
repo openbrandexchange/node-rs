@@ -147,6 +147,7 @@ fn block_rules(t: &str) -> Option<Vec<(&'static str, Kind)>> {
             ("height", Enum(&["medium", "large"])),
             ("overlay", Enum(&["none", "dark", "light"])),
         ],
+        "collections" => vec![("title", Text)],
         "tiles" => vec![("title", Text)],
         "text" => vec![("title", Text), ("body", Body)],
         "image_text" => vec![
@@ -372,6 +373,13 @@ impl<F: Fn(&str) -> bool> Check<'_, F> {
                 self.member(&ptr, blk, k, r);
             }
             match typ {
+                "collections" => {
+                    if let Some(v) = blk.get("max").filter(|v| !v.is_null()) {
+                        if !int(v).is_some_and(|n| (1..=24).contains(&n)) {
+                            self.err(&format!("{ptr}/max"), "1 to 24");
+                        }
+                    }
+                }
                 "tiles" => self.tiles(&ptr, blk),
                 "products" => self.products(&ptr, blk),
                 _ => {}
@@ -707,6 +715,20 @@ mod tests {
                 == "img_ok")
             .ok()
         );
+    }
+
+    #[test]
+    fn collections_block_validates_title_and_max() {
+        let ok = json!({"home": {"blocks": [{"id": "drops", "type": "collections", "title": {"nl": "Drops"}, "max": 8}]}});
+        assert!(validate(&ok, |_| true).ok());
+        let bad = json!({"home": {"blocks": [{"id": "drops", "type": "collections", "max": 0}]}});
+        let v = validate(&bad, |_| true);
+        let ptrs: Vec<&str> = v
+            .errors
+            .iter()
+            .filter_map(|e| e.pointer.as_deref())
+            .collect();
+        assert_eq!(ptrs, vec!["/branding/home/blocks/0/max"]);
     }
 
     #[test]
