@@ -199,7 +199,9 @@
     "submit": "Saada taotlus",
     "sentTitle": "Taotlus saadetud",
     "sent": "Aitäh. {{brand}} vaatab teie taotluse üle ja kirjutab aadressile {{email}}.",
-    "closed": "See kaubamärk ei võta veebis uusi taotlusi vastu. Võtke nendega otse ühendust."
+    "closed": "See kaubamärk ei võta veebis uusi taotlusi vastu. Võtke nendega otse ühendust.",
+    "noPortalTitle": "See link ei ole täielik",
+    "noPortal": "See link ei kuulu ühegi kindla brändi portaali juurde. Kasutage kaubamärgilt saadud täielikku linki või küsige neilt uus."
   },
   "setup": {
     "title": "Seadistage oma edasimüüjate portaal",

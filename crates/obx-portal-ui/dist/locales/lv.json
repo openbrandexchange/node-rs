@@ -199,7 +199,9 @@
     "submit": "Sūtīt pieprasījumu",
     "sentTitle": "Pieprasījums nosūtīts",
     "sent": "Paldies. {{brand}} izskatīs jūsu pieprasījumu un rakstīs uz {{email}}.",
-    "closed": "Šis zīmols tiešsaistē jaunus pieprasījumus nepieņem. Lūdzu, sazinieties ar to tieši."
+    "closed": "Šis zīmols tiešsaistē jaunus pieprasījumus nepieņem. Lūdzu, sazinieties ar to tieši.",
+    "noPortalTitle": "Šī saite ir nepilnīga",
+    "noPortal": "Šī saite nepieder konkrētam zīmola portālam. Izmantojiet pilno saiti, ko saņēmāt no zīmola, vai palūdziet tam jaunu."
   },
   "setup": {
     "title": "Iestatiet savu tirgotāju portālu",

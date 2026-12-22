@@ -199,7 +199,9 @@
     "submit": "Enviar pedido",
     "sentTitle": "Pedido enviado",
     "sent": "Obrigado. {{brand}} vai analisar o seu pedido e escrever-lhe para {{email}}.",
-    "closed": "Esta marca não aceita novos pedidos online. Contacte-a diretamente."
+    "closed": "Esta marca não aceita novos pedidos online. Contacte-a diretamente.",
+    "noPortalTitle": "Esta ligação está incompleta",
+    "noPortal": "Esta ligação não pertence a um portal de marca específico. Utilize a ligação completa que recebeu da marca ou peça-lhe uma nova."
   },
   "setup": {
     "title": "Configure o seu portal de revendedores",

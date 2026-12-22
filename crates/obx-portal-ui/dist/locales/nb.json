@@ -199,7 +199,9 @@
     "submit": "Send forespørsel",
     "sentTitle": "Forespørselen er sendt",
     "sent": "Takk. {{brand}} går gjennom forespørselen og skriver til deg på {{email}}.",
-    "closed": "Dette merket tar ikke imot nye forespørsler på nett. Kontakt dem direkte."
+    "closed": "Dette merket tar ikke imot nye forespørsler på nett. Kontakt dem direkte.",
+    "noPortalTitle": "Denne lenken er ufullstendig",
+    "noPortal": "Lenken hører ikke til en bestemt merkeportal. Bruk hele lenken du fikk fra merket, eller be merket om en ny."
   },
   "setup": {
     "title": "Sett opp forhandlerportalen",

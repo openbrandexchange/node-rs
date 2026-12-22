@@ -199,7 +199,9 @@
     "submit": "Pošlji zahtevo",
     "sentTitle": "Zahteva poslana",
     "sent": "Hvala. {{brand}} bo pregledal vašo zahtevo in vam pisal na {{email}}.",
-    "closed": "Ta blagovna znamka novih zahtev prek spleta ne sprejema. Obrnite se neposredno nanjo."
+    "closed": "Ta blagovna znamka novih zahtev prek spleta ne sprejema. Obrnite se neposredno nanjo.",
+    "noPortalTitle": "Ta povezava ni popolna",
+    "noPortal": "Ta povezava ne pripada določenemu portalu blagovne znamke. Uporabite celotno povezavo, ki ste jo prejeli od znamke, ali jo prosite za novo."
   },
   "setup": {
     "title": "Nastavite svoj portal za trgovce",

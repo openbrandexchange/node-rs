@@ -199,7 +199,9 @@
     "submit": "Siųsti prašymą",
     "sentTitle": "Prašymas išsiųstas",
     "sent": "Ačiū. {{brand}} peržiūrės jūsų prašymą ir parašys jums adresu {{email}}.",
-    "closed": "Šis prekės ženklas nepriima naujų prašymų internetu. Susisiekite su juo tiesiogiai."
+    "closed": "Šis prekės ženklas nepriima naujų prašymų internetu. Susisiekite su juo tiesiogiai.",
+    "noPortalTitle": "Ši nuoroda neišsami",
+    "noPortal": "Ši nuoroda nepriklauso konkrečiam prekės ženklo portalui. Naudokite visą nuorodą, kurią gavote iš prekės ženklo, arba paprašykite naujos."
   },
   "setup": {
     "title": "Nustatykite savo prekybininkų portalą",

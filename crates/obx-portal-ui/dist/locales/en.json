@@ -199,7 +199,9 @@
     "submit": "Send request",
     "sentTitle": "Request sent",
     "sent": "Thank you. {{brand}} will review your request and email you at {{email}}.",
-    "closed": "This brand does not accept new requests online. Please contact them directly."
+    "closed": "This brand does not accept new requests online. Please contact them directly.",
+    "noPortalTitle": "This link is incomplete",
+    "noPortal": "This link does not belong to a specific brand portal. Use the full link you received from the brand, or ask the brand for a new one."
   },
   "setup": {
     "title": "Set up your brand portal",

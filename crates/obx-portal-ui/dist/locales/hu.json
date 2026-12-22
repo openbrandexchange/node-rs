@@ -199,7 +199,9 @@
     "submit": "Kérés elküldése",
     "sentTitle": "Kérés elküldve",
     "sent": "Köszönjük. A(z) {{brand}} átnézi a kérését, és a(z) {{email}} címre ír Önnek.",
-    "closed": "Ez a márka nem fogad új kéréseket online. Kérjük, vegye fel vele közvetlenül a kapcsolatot."
+    "closed": "Ez a márka nem fogad új kéréseket online. Kérjük, vegye fel vele közvetlenül a kapcsolatot.",
+    "noPortalTitle": "Ez a hivatkozás hiányos",
+    "noPortal": "Ez a hivatkozás nem tartozik konkrét márkaportálhoz. Használja a márkától kapott teljes hivatkozást, vagy kérjen tőle újat."
   },
   "setup": {
     "title": "Állítsa be viszonteladói portálját",

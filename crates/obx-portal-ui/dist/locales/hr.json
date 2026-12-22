@@ -199,7 +199,9 @@
     "submit": "Pošalji zahtjev",
     "sentTitle": "Zahtjev poslan",
     "sent": "Hvala. {{brand}} će pregledati vaš zahtjev i pisati vam na {{email}}.",
-    "closed": "Ova marka ne prima nove zahtjeve putem interneta. Obratite joj se izravno."
+    "closed": "Ova marka ne prima nove zahtjeve putem interneta. Obratite joj se izravno.",
+    "noPortalTitle": "Ova poveznica nije potpuna",
+    "noPortal": "Ova poveznica ne pripada određenom portalu marke. Upotrijebite cijelu poveznicu koju ste dobili od marke ili zatražite novu."
   },
   "setup": {
     "title": "Postavite svoj portal za trgovce",

@@ -199,7 +199,9 @@
     "submit": "Anfrage senden",
     "sentTitle": "Anfrage gesendet",
     "sent": "Vielen Dank. {{brand}} prüft Ihre Anfrage und schreibt Ihnen an {{email}}.",
-    "closed": "Diese Marke nimmt online keine neuen Anfragen an. Bitte wenden Sie sich direkt an sie."
+    "closed": "Diese Marke nimmt online keine neuen Anfragen an. Bitte wenden Sie sich direkt an sie.",
+    "noPortalTitle": "Dieser Link ist unvollständig",
+    "noPortal": "Dieser Link gehört zu keinem bestimmten Markenportal. Verwenden Sie den vollständigen Link, den Sie von der Marke erhalten haben, oder bitten Sie die Marke um einen neuen."
   },
   "setup": {
     "title": "Richten Sie Ihr Händlerportal ein",

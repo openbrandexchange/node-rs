@@ -199,7 +199,9 @@
     "submit": "Enviar solicitud",
     "sentTitle": "Solicitud enviada",
     "sent": "Gracias. {{brand}} revisará tu solicitud y te escribirá a {{email}}.",
-    "closed": "Esta marca no acepta solicitudes nuevas en línea. Ponte en contacto con ella directamente."
+    "closed": "Esta marca no acepta solicitudes nuevas en línea. Ponte en contacto con ella directamente.",
+    "noPortalTitle": "Este enlace está incompleto",
+    "noPortal": "Este enlace no pertenece a ningún portal de marca concreto. Usa el enlace completo que recibiste de la marca o pídele uno nuevo."
   },
   "setup": {
     "title": "Configura tu portal para distribuidores",

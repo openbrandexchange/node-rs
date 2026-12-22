@@ -199,7 +199,9 @@
     "submit": "Ibgħat it-talba",
     "sentTitle": "It-talba ntbagħtet",
     "sent": "Grazzi. {{brand}} se jirrevedi t-talba tiegħek u jiktiblek fuq {{email}}.",
-    "closed": "Dan il-brand ma jaċċettax talbiet ġodda online. Jekk jogħġbok ikkuntattjah direttament."
+    "closed": "Dan il-brand ma jaċċettax talbiet ġodda online. Jekk jogħġbok ikkuntattjah direttament.",
+    "noPortalTitle": "Din il-link mhijiex kompluta",
+    "noPortal": "Din il-link ma tappartjenix għal portal ta' brand speċifiku. Uża l-link sħiħa li rċevejt mill-brand, jew itlob waħda ġdida."
   },
   "setup": {
     "title": "Ikkonfigura l-portal għall-bejjiegħa tiegħek",

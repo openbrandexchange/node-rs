@@ -14,8 +14,8 @@ use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
 
 use super::portal::{
-    Filter, SYNC_ZIP_MAX_FILES, brand_names, portal_viewer, query_get, query_pairs, selected_ids,
-    visible_product_ids,
+    Filter, Picks, SYNC_ZIP_MAX_FILES, brand_names, portal_viewer, query_get, query_pairs,
+    selected_ids, visible_product_ids,
 };
 use super::protocol::{product_details, rendition_filename, serve_blob};
 use super::*;
@@ -83,7 +83,7 @@ fn full(v: &Viewer) -> Viewer {
     }
 }
 
-/// The files of products in a variant; `folders` puts each product in a
+/// The files of products (selection keys: one colour or all of them) in a variant; `folders` puts each product in a
 /// folder named after its style number. Paths are unique.
 pub fn zip_files_for(
     app: &App,
@@ -96,10 +96,15 @@ pub fn zip_files_for(
     let fv = full(v);
     let mut out = Vec::new();
     let mut seen = HashSet::new();
-    for chunk in ids.chunks(100) {
+    let picks = Picks::of(ids);
+    for chunk in picks.products.chunks(100) {
         for p in product_details(app, c, &fv, chunk)? {
             let style = p["style_number"].as_str().unwrap_or("").to_string();
+            let pid = p["id"].as_str().unwrap_or("");
             for a in p["assets"].as_array().into_iter().flatten() {
+                if !picks.has_image(pid, a["color_code"].as_str()) {
+                    continue;
+                }
                 let Some((sha, _, _, name)) = asset_file(a, variant) else {
                     continue;
                 };
@@ -338,7 +343,7 @@ fn measurement_cell(m: &Value, key: &str) -> String {
         .unwrap_or_default()
 }
 
-/// The canonical CSV of products (one row per visible variant), with a BOM
+/// The canonical CSV of products (one row per visible variant of the picked colours), with a BOM
 /// and CRLF line ends, every cell formula-safe.
 pub fn build_csv(
     app: &App,
@@ -352,7 +357,8 @@ pub fn build_csv(
     let names = brand_names(c)?;
     let fv = full(v);
     let mut products = Vec::new();
-    for chunk in ids.chunks(100) {
+    let picks = Picks::of(ids);
+    for chunk in picks.products.chunks(100) {
         products.extend(product_details(app, c, &fv, chunk)?);
     }
     let mut attr_keys = BTreeSet::new();
@@ -459,7 +465,13 @@ pub fn build_csv(
             let cells: Vec<String> = cells.iter().map(|c| csv_safe(c)).collect();
             csv_record(&mut out, &cells, delim, true);
         };
-        let variants = p["variants"].as_array().cloned().unwrap_or_default();
+        let pid = p["id"].as_str().unwrap_or("");
+        let variants: Vec<&Value> = p["variants"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .filter(|vv| picks.has_variant(pid, vv["color"]["code"].as_str().unwrap_or("")))
+            .collect();
         if variants.is_empty() {
             let mut row = base.clone();
             row.extend(std::iter::repeat_n(

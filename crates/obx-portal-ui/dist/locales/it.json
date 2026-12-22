@@ -199,7 +199,9 @@
     "submit": "Invia la richiesta",
     "sentTitle": "Richiesta inviata",
     "sent": "Grazie. {{brand}} esaminerà la tua richiesta e ti scriverà all'indirizzo {{email}}.",
-    "closed": "Questo marchio non accetta nuove richieste online. Contattalo direttamente."
+    "closed": "Questo marchio non accetta nuove richieste online. Contattalo direttamente.",
+    "noPortalTitle": "Questo link è incompleto",
+    "noPortal": "Questo link non appartiene a un portale di marca specifico. Usa il link completo ricevuto dal marchio oppure chiedine uno nuovo."
   },
   "setup": {
     "title": "Configura la tua area rivenditori",

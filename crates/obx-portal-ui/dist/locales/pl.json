@@ -199,7 +199,9 @@
     "submit": "Wyślij prośbę",
     "sentTitle": "Prośba wysłana",
     "sent": "Dziękujemy. {{brand}} rozpatrzy Twoją prośbę i napisze na adres {{email}}.",
-    "closed": "Ta marka nie przyjmuje nowych próśb przez internet. Skontaktuj się z nią bezpośrednio."
+    "closed": "Ta marka nie przyjmuje nowych próśb przez internet. Skontaktuj się z nią bezpośrednio.",
+    "noPortalTitle": "Ten link jest niekompletny",
+    "noPortal": "Ten link nie należy do konkretnego portalu marki. Użyj pełnego linku otrzymanego od marki albo poproś markę o nowy."
   },
   "setup": {
     "title": "Skonfiguruj swój portal dla sprzedawców",

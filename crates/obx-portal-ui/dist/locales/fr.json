@@ -199,7 +199,9 @@
     "submit": "Envoyer la demande",
     "sentTitle": "Demande envoyée",
     "sent": "Merci. {{brand}} va examiner votre demande et vous écrira à {{email}}.",
-    "closed": "Cette marque n'accepte pas de nouvelles demandes en ligne. Contactez-la directement."
+    "closed": "Cette marque n'accepte pas de nouvelles demandes en ligne. Contactez-la directement.",
+    "noPortalTitle": "Ce lien est incomplet",
+    "noPortal": "Ce lien ne correspond à aucun portail de marque précis. Utilisez le lien complet reçu de la marque ou demandez-lui un nouveau lien."
   },
   "setup": {
     "title": "Configurez votre espace revendeurs",

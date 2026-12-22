@@ -199,7 +199,9 @@
     "submit": "Lähetä pyyntö",
     "sentTitle": "Pyyntö lähetetty",
     "sent": "Kiitos. {{brand}} käsittelee pyyntösi ja vastaa osoitteeseen {{email}}.",
-    "closed": "Tämä merkki ei ota vastaan uusia pyyntöjä verkossa. Ota yhteyttä suoraan."
+    "closed": "Tämä merkki ei ota vastaan uusia pyyntöjä verkossa. Ota yhteyttä suoraan.",
+    "noPortalTitle": "Linkki on puutteellinen",
+    "noPortal": "Linkki ei kuulu mihinkään tiettyyn brändiportaaliin. Käytä merkiltä saamaasi täydellistä linkkiä tai pyydä merkiltä uusi."
   },
   "setup": {
     "title": "Ota jälleenmyyjäportaali käyttöön",

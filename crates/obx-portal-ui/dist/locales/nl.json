@@ -199,7 +199,9 @@
     "submit": "Aanvraag versturen",
     "sentTitle": "Aanvraag verstuurd",
     "sent": "Bedankt. {{brand}} bekijkt je aanvraag en mailt je op {{email}}.",
-    "closed": "Dit merk neemt online geen nieuwe aanvragen aan. Neem rechtstreeks contact met ze op."
+    "closed": "Dit merk neemt online geen nieuwe aanvragen aan. Neem rechtstreeks contact met ze op.",
+    "noPortalTitle": "Deze link is niet compleet",
+    "noPortal": "Deze link hoort niet bij een specifiek merkportaal. Gebruik de volledige link die je van het merk hebt gekregen, of vraag het merk om een nieuwe."
   },
   "setup": {
     "title": "Richt je beeldbank in",
