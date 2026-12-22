@@ -199,7 +199,9 @@
     "submit": "Trimite cererea",
     "sentTitle": "Cerere trimisă",
     "sent": "Mulțumim. {{brand}} vă va analiza cererea și vă va scrie la {{email}}.",
-    "closed": "Această marcă nu acceptă cereri noi online. Contactați-o direct."
+    "closed": "Această marcă nu acceptă cereri noi online. Contactați-o direct.",
+    "noPortalTitle": "Acest link este incomplet",
+    "noPortal": "Acest link nu aparține unui anumit portal de marcă. Folosiți linkul complet primit de la marcă sau cereți-i unul nou."
   },
   "setup": {
     "title": "Configurați-vă portalul pentru comercianți",

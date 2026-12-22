@@ -669,6 +669,8 @@ pub fn public_branding_value(c: &Connection, base: &str, setup_done: bool) -> Re
         json!({"name": s.display_name(), "logo_url": logo, "accent_color": s.branding.accent_color,
         "welcome_text": s.branding.welcome_text, "languages": langs, "default_language": langs[0],
         "access_requests_enabled": s.portal.access_requests_enabled, "setup_required": !setup_done, "brands": brands,
+        // One node, one portal: the address always names it (admin-ui docs/node-integration.md).
+        "portal_resolved": true,
         "portal_name": s.branding.portal_name, "favicon_url": crate::branding::favicon_url(base, &s),
         "theme": s.branding.theme, "login": crate::branding::public_login(c, &s)?}),
     )

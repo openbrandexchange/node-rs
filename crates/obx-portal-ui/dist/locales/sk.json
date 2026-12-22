@@ -199,7 +199,9 @@
     "submit": "Odoslať žiadosť",
     "sentTitle": "Žiadosť odoslaná",
     "sent": "Ďakujeme. {{brand}} vašu žiadosť posúdi a napíše vám na {{email}}.",
-    "closed": "Táto značka online nové žiadosti neprijíma. Kontaktujte ju, prosím, priamo."
+    "closed": "Táto značka online nové žiadosti neprijíma. Kontaktujte ju, prosím, priamo.",
+    "noPortalTitle": "Tento odkaz nie je úplný",
+    "noPortal": "Tento odkaz nepatrí ku konkrétnemu portálu značky. Použite celý odkaz, ktorý ste dostali od značky, alebo ju požiadajte o nový."
   },
   "setup": {
     "title": "Nastavte si portál pre predajcov",

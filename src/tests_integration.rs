@@ -731,3 +731,116 @@ async fn portal_appearance_round_trip() {
     let fav = s["branding"]["favicon_url"].as_str().unwrap().to_string();
     assert_eq!(n.http.get(fav).send().await.unwrap().status(), 200);
 }
+
+/// A selection entry is a product (every colour) or `{product}::{colour}`:
+/// the selection, its counter, its files and its data follow the colour.
+#[tokio::test(flavor = "multi_thread", worker_threads = 4)]
+async fn portal_selection_per_colour() {
+    use reqwest::Method as M;
+    let n = Node::start().await;
+    n.import_fixtures().await;
+    let s = n.admin().await;
+    let b: Value = n
+        .http
+        .get(format!("{}/admin/api/public/branding", n.base))
+        .send()
+        .await
+        .unwrap()
+        .json()
+        .await
+        .unwrap();
+    assert_eq!(b["portal_resolved"], true);
+
+    // A product with two colours that both have their own photos.
+    let (pid, one, other, shared): (String, (String, i64), (String, i64), i64) = n
+        .app
+        .db
+        .read(|c| {
+            let mut st = c.prepare(
+                "SELECT product_id, color_code, COUNT(*) FROM assets WHERE visible = 1 AND color_code IS NOT NULL AND (expires_at IS NULL OR expires_at = '') GROUP BY 1, 2 ORDER BY 1, 2",
+            )?;
+            let rows: Vec<(String, String, i64)> = st
+                .query_map([], |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)))?
+                .collect::<Result<_, _>>()?;
+            let w = rows.windows(2).find(|w| w[0].0 == w[1].0).expect("two colours");
+            let shared = c.query_row(
+                "SELECT COUNT(*) FROM assets WHERE visible = 1 AND color_code IS NULL AND product_id = ?",
+                [&w[0].0],
+                |r| r.get(0),
+            )?;
+            Ok((
+                w[0].0.clone(),
+                (w[0].1.clone(), w[0].2),
+                (w[1].1.clone(), w[1].2),
+                shared,
+            ))
+        })
+        .await
+        .unwrap();
+    let key = format!("{pid}::{}", one.0);
+    let key2 = format!("{pid}::{}", other.0);
+    let put = |ids: Value| {
+        s.must(
+            200,
+            M::PUT,
+            "/admin/api/portal/selection",
+            Some(json!({ "product_ids": ids })),
+        )
+    };
+    // The colour codes in the selection's data file.
+    let colors = || async {
+        let r = s
+            .req(M::GET, "/admin/api/portal/selection/data.csv")
+            .send()
+            .await
+            .unwrap();
+        assert_eq!(r.status(), 200);
+        let t = obx_format::importfmt::parse_csv(&r.bytes().await.unwrap()).unwrap();
+        assert!(t.has("color_code"));
+        t.rows
+            .iter()
+            .map(|r| r.get("color_code").to_string())
+            .collect::<std::collections::BTreeSet<_>>()
+    };
+
+    // One colour, listed twice, next to what does not exist.
+    let got = put(json!([
+        key,
+        key,
+        format!("{pid}::"),
+        format!("{pid}::NOPE"),
+        "prd_nope::X"
+    ]))
+    .await;
+    assert_eq!(got["product_ids"], json!([key]));
+    assert_eq!(got["image_count"], one.1 + shared);
+    assert_eq!(colors().await, [one.0.clone()].into());
+    let zip = s
+        .req(M::GET, "/admin/api/portal/selection/download.zip")
+        .send()
+        .await
+        .unwrap();
+    assert_eq!(zip.status(), 200);
+    let bytes = zip.bytes().await.unwrap();
+    let z = zip::ZipArchive::new(std::io::Cursor::new(bytes)).unwrap();
+    let images = z
+        .file_names()
+        .filter(|f| !f.as_ref().unwrap().ends_with(".csv"))
+        .count();
+    assert_eq!(images as i64, one.1 + shared);
+
+    // Two colours: a photo without a colour counts once.
+    let got = put(json!([key2, key])).await;
+    assert_eq!(got["product_ids"], json!([key2, key]));
+    assert_eq!(got["image_count"], one.1 + other.1 + shared);
+    assert_eq!(colors().await, [one.0.clone(), other.0.clone()].into());
+
+    // The bare product id still means every colour, and wins from its colours.
+    let whole = put(json!([pid])).await;
+    assert_eq!(whole["product_ids"], json!([pid]));
+    assert!(whole["image_count"].as_i64().unwrap() >= one.1 + other.1 + shared);
+    let both = put(json!([key, pid])).await;
+    assert_eq!(both["product_ids"], json!([pid]));
+    assert_eq!(both["image_count"], whole["image_count"]);
+    assert!(colors().await.is_superset(&[one.0, other.0].into()));
+}

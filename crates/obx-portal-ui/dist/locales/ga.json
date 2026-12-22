@@ -199,7 +199,9 @@
     "submit": "Seol an t-iarratas",
     "sentTitle": "Iarratas seolta",
     "sent": "Go raibh maith agat. Déanfaidh {{brand}} athbhreithniú ar d’iarratas agus scríobhfaidh sé chugat ag {{email}}.",
-    "closed": "Ní ghlacann an branda seo le hiarratais nua ar líne. Déan teagmháil díreach leis, le do thoil."
+    "closed": "Ní ghlacann an branda seo le hiarratais nua ar líne. Déan teagmháil díreach leis, le do thoil.",
+    "noPortalTitle": "Tá an nasc seo neamhiomlán",
+    "noPortal": "Ní bhaineann an nasc seo le tairseach branda ar leith. Úsáid an nasc iomlán a fuair tú ón mbranda, nó iarr ceann nua air."
   },
   "setup": {
     "title": "Socraigh do thairseach miondíoltóirí",

@@ -199,7 +199,9 @@
     "submit": "Send anmodning",
     "sentTitle": "Anmodning sendt",
     "sent": "Tak. {{brand}} gennemgår din anmodning og skriver til dig på {{email}}.",
-    "closed": "Dette mærke tager ikke imod nye anmodninger online. Kontakt dem direkte."
+    "closed": "Dette mærke tager ikke imod nye anmodninger online. Kontakt dem direkte.",
+    "noPortalTitle": "Dette link er ikke komplet",
+    "noPortal": "Linket hører ikke til en bestemt brandportal. Brug det fulde link, du har fået af mærket, eller bed mærket om et nyt."
   },
   "setup": {
     "title": "Opsæt din forhandlerportal",

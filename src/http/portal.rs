@@ -3,7 +3,7 @@
 //! with facets, product detail, EAN paste, the selection and self-service
 //! API keys. Downloads are in `portal_downloads`.
 
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 use axum::body::Bytes;
 use axum::extract::{Path, RawQuery, State};
@@ -558,10 +558,67 @@ pub async fn gtin_lookup(
 
 // ---- selection ---------------------------------------------------------------------------
 
-/// The ids visible to v, in the order given, without duplicates.
-pub fn visible_product_ids(c: &Connection, v: &Viewer, ids: &[String]) -> Result<Vec<String>> {
-    let mut okset = std::collections::HashSet::new();
-    for chunk in ids.chunks(500) {
+/// A selection key: a product id (every colour of it) or
+/// `{product id}::{colour code}` (that colour only).
+fn split_key(key: &str) -> (&str, Option<&str>) {
+    match key.split_once("::") {
+        Some((id, color)) => (id, Some(color)),
+        None => (key, None),
+    }
+}
+
+/// The products behind selection keys, and which colours of them are meant.
+#[derive(Debug, Default)]
+pub struct Picks {
+    /// Product ids in the order given, each once.
+    pub products: Vec<String>,
+    /// Only for products of which single colours were picked.
+    colors: HashMap<String, HashSet<String>>,
+}
+
+impl Picks {
+    pub fn of(keys: &[String]) -> Picks {
+        let mut out = Picks::default();
+        let whole: HashSet<&str> = keys
+            .iter()
+            .filter_map(|k| match split_key(k) {
+                (id, None) => Some(id),
+                _ => None,
+            })
+            .collect();
+        let mut seen = HashSet::new();
+        for key in keys {
+            let (id, color) = split_key(key);
+            if seen.insert(id) {
+                out.products.push(id.to_string());
+            }
+            if let Some(color) = color.filter(|_| !whole.contains(id)) {
+                out.colors
+                    .entry(id.to_string())
+                    .or_default()
+                    .insert(color.to_string());
+            }
+        }
+        out
+    }
+
+    pub fn has_variant(&self, product: &str, color: &str) -> bool {
+        self.colors.get(product).is_none_or(|c| c.contains(color))
+    }
+
+    /// An image without a colour belongs to every colour of its product.
+    pub fn has_image(&self, product: &str, color: Option<&str>) -> bool {
+        color.is_none_or(|c| c.is_empty() || self.has_variant(product, c))
+    }
+}
+
+/// The selection keys visible to v, in the order given, without duplicates;
+/// a colour is left out when its whole product is listed too.
+pub fn visible_product_ids(c: &Connection, v: &Viewer, keys: &[String]) -> Result<Vec<String>> {
+    let picks = Picks::of(keys);
+    let mut okset = HashSet::new();
+    let mut colors: HashSet<(String, String)> = HashSet::new();
+    for chunk in picks.products.chunks(500) {
         let (bf, bargs) = v.brand_filter("brand_id");
         let mut args: Vec<String> = chunk.to_vec();
         args.extend(bargs);
@@ -575,25 +632,55 @@ pub fn visible_product_ids(c: &Connection, v: &Viewer, ids: &[String]) -> Result
             okset.insert(r?);
         }
     }
-    let mut seen = std::collections::HashSet::new();
-    Ok(ids
+    let by_color: Vec<&String> = picks.colors.keys().collect();
+    for chunk in by_color.chunks(500) {
+        for table in ["variants", "assets"] {
+            let mut st = c.prepare(&format!(
+                "SELECT DISTINCT product_id, color_code FROM {table} WHERE visible = 1 AND color_code IS NOT NULL AND product_id IN {}",
+                in_list(chunk.len())
+            ))?;
+            for r in st.query_map(rusqlite::params_from_iter(chunk.iter()), |r| {
+                Ok((r.get::<_, String>(0)?, r.get::<_, String>(1)?))
+            })? {
+                colors.insert(r?);
+            }
+        }
+    }
+    let mut seen = HashSet::new();
+    Ok(keys
         .iter()
-        .filter(|id| okset.contains(*id) && seen.insert((*id).clone()))
+        .filter(|key| {
+            let (id, color) = split_key(key);
+            okset.contains(id)
+                && color.is_none_or(|color| {
+                    // No colours kept for it: the whole product is listed.
+                    picks.colors.contains_key(id)
+                        && colors.contains(&(id.to_string(), color.to_string()))
+                })
+                && seen.insert(key.as_str())
+        })
         .cloned()
         .collect())
 }
 
-pub fn count_images(c: &Connection, ids: &[String]) -> Result<i64> {
+pub fn count_images(c: &Connection, keys: &[String]) -> Result<i64> {
+    let picks = Picks::of(keys);
     let mut n = 0;
-    for chunk in ids.chunks(500) {
+    for chunk in picks.products.chunks(500) {
         let mut st = c.prepare(&format!(
-            "SELECT expires_at FROM assets WHERE visible = 1 AND product_id IN {}",
+            "SELECT product_id, color_code, expires_at FROM assets WHERE visible = 1 AND product_id IN {}",
             in_list(chunk.len())
         ))?;
-        for e in st.query_map(rusqlite::params_from_iter(chunk.iter()), |r| {
-            r.get::<_, Option<String>>(0)
+        for row in st.query_map(rusqlite::params_from_iter(chunk.iter()), |r| {
+            Ok((
+                r.get::<_, String>(0)?,
+                r.get::<_, Option<String>>(1)?,
+                r.get::<_, Option<String>>(2)?,
+            ))
         })? {
-            if asset_visible_now(e?.as_deref()) {
+            let (product, color, expires) = row?;
+            if asset_visible_now(expires.as_deref()) && picks.has_image(&product, color.as_deref())
+            {
                 n += 1;
             }
         }

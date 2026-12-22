@@ -199,7 +199,9 @@
     "submit": "Skicka begäran",
     "sentTitle": "Begäran skickad",
     "sent": "Tack. {{brand}} går igenom din begäran och skriver till dig på {{email}}.",
-    "closed": "Det här varumärket tar inte emot nya förfrågningar online. Kontakta dem direkt."
+    "closed": "Det här varumärket tar inte emot nya förfrågningar online. Kontakta dem direkt.",
+    "noPortalTitle": "Länken är ofullständig",
+    "noPortal": "Länken hör inte till någon särskild varumärkesportal. Använd hela länken du fick av varumärket eller be dem om en ny."
   },
   "setup": {
     "title": "Konfigurera er återförsäljarportal",
