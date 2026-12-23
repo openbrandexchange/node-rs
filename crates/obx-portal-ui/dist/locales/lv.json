@@ -1139,10 +1139,7 @@
       "title": "Lejupielādēt pasūtījumu",
       "intro": "Ievelciet savu pasūtījumu (PDF, Excel vai CSV) vai ielīmējiet preču numurus, modeļu numurus vai EAN kodus. Saņemsiet tieši pasūtīto preču fotoattēlus.",
       "label": "Vai ielīmējiet preču numurus, modeļu numurus vai EAN kodus",
-      "detected_zero": "Atpazīts {{count}} kodu",
-      "detected_one": "Atpazīts {{count}} kods",
-      "detected_other": "Atpazīti {{count}} kodi",
-      "tooMany": "Ne vairāk kā {{max}} kodu vienā reizē.",
+      "lines": "Rindas: {{lines}}",
       "submit": "Atrast manu pasūtījumu",
       "results": "Rezultāti",
       "addAll_zero": "Pievienot {{count}} preču izlasei",
@@ -1161,6 +1158,7 @@
       "soon": "Fotoattēli sekos",
       "soonHint": "Zīmols zina šīs preces. Fotoattēli nāks kopā ar norādīto kolekciju.",
       "unknown": "Nav atpazīti",
+      "withData": "Preču dati ({{formats}}) ir zip failā.",
       "download": "Lejupielādēt manu pasūtījumu"
     },
     "jobs": {

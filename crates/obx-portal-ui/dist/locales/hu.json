@@ -1114,9 +1114,7 @@
       "title": "Rendelés letöltése",
       "intro": "Húzza ide a rendelését (PDF, Excel vagy CSV), vagy illesszen be cikkszámokat, modellszámokat vagy EAN-kódokat. Pontosan a megrendelt termékek fotóit kapja meg.",
       "label": "Vagy illesszen be cikkszámokat, modellszámokat vagy EAN-kódokat",
-      "detected_one": "{{count}} kód felismerve",
-      "detected_other": "{{count}} kód felismerve",
-      "tooMany": "Egyszerre legfeljebb {{max}} kód.",
+      "lines": "Sorok: {{lines}}",
       "submit": "Rendelésem keresése",
       "results": "Eredmények",
       "addAll_one": "{{count}} termék hozzáadása a válogatáshoz",
@@ -1133,6 +1131,7 @@
       "soon": "A fotók később érkeznek",
       "soonHint": "A márka ismeri ezeket a termékeket. A fotók a megadott kollekcióval érkeznek.",
       "unknown": "Nem felismert",
+      "withData": "A termékadatok ({{formats}}) a zipben vannak.",
       "download": "Rendelésem letöltése"
     },
     "jobs": {

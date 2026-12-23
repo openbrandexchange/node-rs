@@ -1114,9 +1114,7 @@
       "title": "Laadi oma tellimus alla",
       "intro": "Lohistage oma tellimus siia (PDF, Excel või CSV) või kleepige artikli-, mudeli- või EAN-koodid. Saate täpselt tellitud toodete fotod.",
       "label": "Või kleepige artikli-, mudeli- või EAN-koodid",
-      "detected_one": "{{count}} kood tuvastatud",
-      "detected_other": "{{count}} koodi tuvastatud",
-      "tooMany": "Korraga kuni {{max}} koodi.",
+      "lines": "Ridu: {{lines}}",
       "submit": "Leia minu tellimus",
       "results": "Tulemused",
       "addAll_one": "Lisa {{count}} toode valikusse",
@@ -1133,6 +1131,7 @@
       "soon": "Fotod tulekul",
       "soonHint": "Kaubamärk tunneb neid tooteid. Fotod tulevad koos märgitud kollektsiooniga.",
       "unknown": "Ei tuvastatud",
+      "withData": "Tooteandmed ({{formats}}) on zip-failis.",
       "download": "Laadi minu tellimus alla"
     },
     "jobs": {

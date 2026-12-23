@@ -1139,10 +1139,7 @@
       "title": "Descarcă comanda",
       "intro": "Trageți aici comanda (PDF, Excel sau CSV) sau lipiți coduri de articol, de model sau EAN. Primiți fotografiile exact pentru ce ați comandat.",
       "label": "Sau lipiți coduri de articol, de model sau EAN",
-      "detected_one": "{{count}} cod recunoscut",
-      "detected_few": "{{count}} coduri recunoscute",
-      "detected_other": "{{count}} de coduri recunoscute",
-      "tooMany": "Cel mult {{max}} de coduri o dată.",
+      "lines": "Rânduri: {{lines}}",
       "submit": "Găsește comanda mea",
       "results": "Rezultate",
       "addAll_one": "Adaugă {{count}} articol la selecție",
@@ -1161,6 +1158,7 @@
       "soon": "Fotografiile urmează",
       "soonHint": "Marca știe aceste articole. Fotografiile vin odată cu colecția indicată.",
       "unknown": "Nerecunoscute",
+      "withData": "Datele despre articole ({{formats}}) sunt în zip.",
       "download": "Descarcă comanda mea"
     },
     "jobs": {

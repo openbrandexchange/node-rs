@@ -1114,9 +1114,7 @@
       "title": "Last ned bestillingen din",
       "intro": "Dra bestillingen din hit (PDF, Excel eller CSV), eller lim inn varenumre, modellnumre eller EAN-koder. Du får bildene av nøyaktig det du har bestilt.",
       "label": "Eller lim inn varenumre, modellnumre eller EAN-koder",
-      "detected_one": "{{count}} kode gjenkjent",
-      "detected_other": "{{count}} koder gjenkjent",
-      "tooMany": "Høyst {{max}} koder om gangen.",
+      "lines": "Linjer: {{lines}}",
       "submit": "Finn bestillingen min",
       "results": "Resultater",
       "addAll_one": "Legg {{count}} vare i utvalget",
@@ -1133,6 +1131,7 @@
       "soon": "Bilder kommer",
       "soonHint": "Merket kjenner disse varene. Bildene kommer med kolleksjonen som vises.",
       "unknown": "Ikke gjenkjent",
+      "withData": "Varedata ({{formats}}) er med i zip-filen.",
       "download": "Last ned bestillingen min"
     },
     "jobs": {

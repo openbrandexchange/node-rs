@@ -1139,10 +1139,7 @@
       "title": "Scarica il tuo ordine",
       "intro": "Trascina il tuo ordine (PDF, Excel o CSV) o incolla codici articolo, codici modello o EAN. Ricevi le foto esattamente di ciò che hai ordinato.",
       "label": "Oppure incolla codici articolo, codici modello o EAN",
-      "detected_one": "{{count}} codice riconosciuto",
-      "detected_many": "{{count}} codici riconosciuti",
-      "detected_other": "{{count}} codici riconosciuti",
-      "tooMany": "Al massimo {{max}} codici alla volta.",
+      "lines": "Righe: {{lines}}",
       "submit": "Trova il mio ordine",
       "results": "Risultati",
       "addAll_one": "Aggiungi {{count}} articolo alla selezione",
@@ -1161,6 +1158,7 @@
       "soon": "Foto in arrivo",
       "soonHint": "Il marchio conosce questi articoli. Le foto arrivano con la collezione indicata.",
       "unknown": "Non riconosciuti",
+      "withData": "I dati articolo ({{formats}}) sono nello zip.",
       "download": "Scarica il mio ordine"
     },
     "jobs": {

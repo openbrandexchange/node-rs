@@ -1114,9 +1114,7 @@
       "title": "Download your order",
       "intro": "Drop your order (PDF, Excel or CSV) or paste article numbers, style numbers or EANs. You get the photos of exactly what you ordered.",
       "label": "Or paste article numbers, style numbers or EANs",
-      "detected_one": "{{count}} code recognised",
-      "detected_other": "{{count}} codes recognised",
-      "tooMany": "At most {{max}} codes at once.",
+      "lines": "Lines: {{lines}}",
       "submit": "Find my order",
       "results": "Results",
       "addAll_one": "Add {{count}} article to selection",
@@ -1133,6 +1131,7 @@
       "soon": "Photos to follow",
       "soonHint": "The brand knows these articles. Their photos come with the collection shown.",
       "unknown": "Not recognised",
+      "withData": "The article data ({{formats}}) is in the zip.",
       "download": "Download my order"
     },
     "jobs": {

@@ -1164,11 +1164,7 @@
       "title": "Stáhnout objednávku",
       "intro": "Přetáhněte sem svou objednávku (PDF, Excel nebo CSV) nebo vložte čísla artiklů, modelů či kódy EAN. Dostanete fotografie přesně toho, co jste objednali.",
       "label": "Nebo vložte čísla artiklů, modelů či kódy EAN",
-      "detected_one": "Rozpoznán {{count}} kód",
-      "detected_few": "Rozpoznány {{count}} kódy",
-      "detected_many": "Rozpoznáno {{count}} kódu",
-      "detected_other": "Rozpoznáno {{count}} kódů",
-      "tooMany": "Nejvýše {{max}} kódů najednou.",
+      "lines": "Řádky: {{lines}}",
       "submit": "Najít mou objednávku",
       "results": "Výsledky",
       "addAll_one": "Přidat {{count}} artikl do výběru",
@@ -1189,6 +1185,7 @@
       "soon": "Fotografie budou následovat",
       "soonHint": "Značka tyto artikly zná. Fotografie přijdou s uvedenou kolekcí.",
       "unknown": "Nerozpoznáno",
+      "withData": "Údaje o artiklech ({{formats}}) jsou v zipu.",
       "download": "Stáhnout mou objednávku"
     },
     "jobs": {

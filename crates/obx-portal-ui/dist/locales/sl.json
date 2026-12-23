@@ -1164,11 +1164,7 @@
       "title": "Prenesi naročilo",
       "intro": "Povlecite sem svoje naročilo (PDF, Excel ali CSV) ali prilepite številke artiklov, modelov ali kode EAN. Dobite fotografije natanko tega, kar ste naročili.",
       "label": "Ali prilepite številke artiklov, modelov ali kode EAN",
-      "detected_one": "Prepoznana {{count}} koda",
-      "detected_two": "Prepoznani {{count}} kodi",
-      "detected_few": "Prepoznane {{count}} kode",
-      "detected_other": "Prepoznanih {{count}} kod",
-      "tooMany": "Največ {{max}} kod naenkrat.",
+      "lines": "Vrstice: {{lines}}",
       "submit": "Poišči moje naročilo",
       "results": "Rezultati",
       "addAll_one": "Dodaj {{count}} artikel v izbor",
@@ -1189,6 +1185,7 @@
       "soon": "Fotografije sledijo",
       "soonHint": "Znamka te artikle pozna. Fotografije pridejo z navedeno kolekcijo.",
       "unknown": "Ni prepoznano",
+      "withData": "Podatki o artiklih ({{formats}}) so v zipu.",
       "download": "Prenesi moje naročilo"
     },
     "jobs": {

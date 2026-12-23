@@ -1164,11 +1164,7 @@
       "title": "Atsisiųsti užsakymą",
       "intro": "Įtempkite savo užsakymą (PDF, Excel arba CSV) arba įklijuokite prekių, modelių numerius ar EAN kodus. Gausite tiksliai užsakytų prekių nuotraukas.",
       "label": "Arba įklijuokite prekių, modelių numerius ar EAN kodus",
-      "detected_one": "Atpažintas {{count}} kodas",
-      "detected_few": "Atpažinti {{count}} kodai",
-      "detected_many": "Atpažinta {{count}} kodo",
-      "detected_other": "Atpažinta {{count}} kodų",
-      "tooMany": "Ne daugiau kaip {{max}} kodų vienu kartu.",
+      "lines": "Eilutės: {{lines}}",
       "submit": "Rasti mano užsakymą",
       "results": "Rezultatai",
       "addAll_one": "Įtraukti {{count}} prekę į pasirinkimą",
@@ -1189,6 +1185,7 @@
       "soon": "Nuotraukos bus vėliau",
       "soonHint": "Prekės ženklas žino šias prekes. Nuotraukos atkeliaus su nurodyta kolekcija.",
       "unknown": "Neatpažinta",
+      "withData": "Prekių duomenys ({{formats}}) yra zip faile.",
       "download": "Atsisiųsti mano užsakymą"
     },
     "jobs": {

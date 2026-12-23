@@ -1114,9 +1114,7 @@
       "title": "Bestelling downloaden",
       "intro": "Sleep je bestelling hierheen (PDF, Excel of CSV) of plak artikelnummers, stijlnummers of EAN's. Je krijgt de foto's van precies wat je hebt besteld.",
       "label": "Of plak artikelnummers, stijlnummers of EAN's",
-      "detected_one": "{{count}} code herkend",
-      "detected_other": "{{count}} codes herkend",
-      "tooMany": "Hooguit {{max}} codes tegelijk.",
+      "lines": "Regels: {{lines}}",
       "submit": "Bestelling zoeken",
       "results": "Resultaten",
       "addAll_one": "{{count}} artikel aan selectie toevoegen",
@@ -1133,6 +1131,7 @@
       "soon": "Foto's volgen nog",
       "soonHint": "Het merk kent deze artikelen. De foto's komen met de collectie die erbij staat.",
       "unknown": "Niet herkend",
+      "withData": "De artikeldata ({{formats}}) zit in de zip.",
       "download": "Download mijn bestelling"
     },
     "jobs": {

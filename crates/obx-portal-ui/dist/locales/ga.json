@@ -1189,12 +1189,7 @@
       "title": "Íoslódáil d’ordú",
       "intro": "Scaoil d’ordú anseo (PDF, Excel nó CSV) nó greamaigh uimhreacha earraí, uimhreacha stíle nó cóid EAN. Gheobhaidh tú grianghraif de na rudaí a d’ordaigh tú go díreach.",
       "label": "Nó greamaigh uimhreacha earraí, uimhreacha stíle nó cóid EAN",
-      "detected_one": "Cóid aitheanta: {{count}}",
-      "detected_two": "Cóid aitheanta: {{count}}",
-      "detected_few": "Cóid aitheanta: {{count}}",
-      "detected_many": "Cóid aitheanta: {{count}}",
-      "detected_other": "Cóid aitheanta: {{count}}",
-      "tooMany": "{{max}} cód ar a mhéad in aon uair amháin.",
+      "lines": "Línte: {{lines}}",
       "submit": "Aimsigh m’ordú",
       "results": "Torthaí",
       "addAll_one": "Cuir earraí leis an rogha ({{count}})",
@@ -1217,6 +1212,7 @@
       "soon": "Grianghraif le teacht",
       "soonHint": "Tá na hearraí seo ar eolas ag an mbranda. Tiocfaidh na grianghraif leis an mbailiúchán atá luaite.",
       "unknown": "Gan aithint",
+      "withData": "Tá na sonraí earraí ({{formats}}) sa zip.",
       "download": "Íoslódáil m’ordú"
     },
     "jobs": {

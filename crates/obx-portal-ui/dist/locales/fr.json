@@ -1139,10 +1139,7 @@
       "title": "Télécharger votre commande",
       "intro": "Déposez votre commande (PDF, Excel ou CSV) ou collez des références d'article, de modèle ou des EAN. Vous obtenez les photos de ce que vous avez commandé, ni plus ni moins.",
       "label": "Ou collez des références d'article, de modèle ou des EAN",
-      "detected_one": "{{count}} code reconnu",
-      "detected_many": "{{count}} codes reconnus",
-      "detected_other": "{{count}} codes reconnus",
-      "tooMany": "{{max}} codes au maximum à la fois.",
+      "lines": "Lignes : {{lines}}",
       "submit": "Trouver ma commande",
       "results": "Résultats",
       "addAll_one": "Ajouter {{count}} article à la sélection",
@@ -1161,6 +1158,7 @@
       "soon": "Photos à venir",
       "soonHint": "La marque connaît ces articles. Leurs photos arrivent avec la collection indiquée.",
       "unknown": "Non reconnus",
+      "withData": "Les données articles ({{formats}}) sont dans le zip.",
       "download": "Télécharger ma commande"
     },
     "jobs": {

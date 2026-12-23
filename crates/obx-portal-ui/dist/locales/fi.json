@@ -1114,9 +1114,7 @@
       "title": "Lataa tilauksesi",
       "intro": "Vedä tilauksesi tähän (PDF, Excel tai CSV) tai liitä tuotenumeroita, mallinumeroita tai EAN-koodeja. Saat kuvat juuri siitä, mitä tilasit.",
       "label": "Tai liitä tuotenumeroita, mallinumeroita tai EAN-koodeja",
-      "detected_one": "{{count}} koodi tunnistettu",
-      "detected_other": "{{count}} koodia tunnistettu",
-      "tooMany": "Enintään {{max}} koodia kerralla.",
+      "lines": "Rivejä: {{lines}}",
       "submit": "Etsi tilaukseni",
       "results": "Tulokset",
       "addAll_one": "Lisää {{count}} tuote valikoimaan",
@@ -1133,6 +1131,7 @@
       "soon": "Kuvat tulossa",
       "soonHint": "Merkki tuntee nämä tuotteet. Kuvat tulevat mainitun malliston mukana.",
       "unknown": "Ei tunnistettu",
+      "withData": "Tuotetiedot ({{formats}}) ovat zip-tiedostossa.",
       "download": "Lataa tilaukseni"
     },
     "jobs": {
