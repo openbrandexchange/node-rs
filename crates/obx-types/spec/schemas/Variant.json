@@ -50,6 +50,17 @@
     "color": {
       "$ref": "Color.json"
     },
+    "collection_id": {
+      "anyOf": [
+        {
+          "$ref": "Common.json#/$defs/Id"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Proposal 0006 (optional member): the id of the released collection of this variant's colour, or null."
+    },
     "size": {
       "type": [
         "string",
@@ -84,8 +95,27 @@
         }
       ]
     },
+    "related_gtins": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "$ref": "Common.json#/$defs/Gtin14"
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Proposal 0011 (optional member): normalised GTIN-14 codes of related products paired with this variant's colour in visible product sets (one representative GTIN-14 per related product colour, preferring the same size when available, never including this variant's own colour)."
+    },
     "updated_at": {
       "$ref": "Common.json#/$defs/DateTime"
+    },
+    "language_fallbacks": {
+      "$ref": "Common.json#/$defs/LanguageFallbacks",
+      "description": "Only present when the request selected a language (`lang` or `Accept-Language`, protocol.md §2.3): which localised fields of this object fell back to another language. Pointers into nested variants and assets are in their own objects."
     }
   },
   "required": [

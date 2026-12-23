@@ -1989,6 +1989,7 @@ pub fn variant_rep(r: &Row, d: VariantData) -> VariantRep {
         size_length: d.size_length,
         size_system: d.size_system,
         measurements: d.measurements,
+        related_gtins: None,
         ext: d.ext,
     }
 }
