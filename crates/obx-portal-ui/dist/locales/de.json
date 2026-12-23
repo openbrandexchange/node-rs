@@ -1114,9 +1114,7 @@
       "title": "Bestellung herunterladen",
       "intro": "Ziehen Sie Ihre Bestellung hierher (PDF, Excel oder CSV) oder fügen Sie Artikelnummern, Modellnummern oder EANs ein. Sie erhalten die Fotos genau der bestellten Artikel.",
       "label": "Oder Artikelnummern, Modellnummern oder EANs einfügen",
-      "detected_one": "{{count}} Code erkannt",
-      "detected_other": "{{count}} Codes erkannt",
-      "tooMany": "Höchstens {{max}} Codes auf einmal.",
+      "lines": "Zeilen: {{lines}}",
       "submit": "Bestellung suchen",
       "results": "Ergebnisse",
       "addAll_one": "{{count}} Artikel zur Auswahl hinzufügen",
@@ -1133,6 +1131,7 @@
       "soon": "Fotos folgen",
       "soonHint": "Die Marke kennt diese Artikel. Die Fotos kommen mit der angegebenen Kollektion.",
       "unknown": "Nicht erkannt",
+      "withData": "Die Artikeldaten ({{formats}}) sind in der Zip-Datei enthalten.",
       "download": "Meine Bestellung herunterladen"
     },
     "jobs": {

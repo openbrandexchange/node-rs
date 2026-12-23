@@ -1164,11 +1164,7 @@
       "title": "Stiahnuť objednávku",
       "intro": "Presuňte sem svoju objednávku (PDF, Excel alebo CSV) alebo vložte čísla tovaru, modelov či kódy EAN. Dostanete fotografie presne toho, čo ste objednali.",
       "label": "Alebo vložte čísla tovaru, modelov či kódy EAN",
-      "detected_one": "Rozpoznaný {{count}} kód",
-      "detected_few": "Rozpoznané {{count}} kódy",
-      "detected_many": "Rozpoznaných {{count}} kódu",
-      "detected_other": "Rozpoznaných {{count}} kódov",
-      "tooMany": "Najviac {{max}} kódov naraz.",
+      "lines": "Riadky: {{lines}}",
       "submit": "Nájsť moju objednávku",
       "results": "Výsledky",
       "addAll_one": "Pridať {{count}} tovar do výberu",
@@ -1189,6 +1185,7 @@
       "soon": "Fotografie budú nasledovať",
       "soonHint": "Značka tento tovar pozná. Fotografie prídu s uvedenou kolekciou.",
       "unknown": "Nerozpoznané",
+      "withData": "Údaje o tovare ({{formats}}) sú v zipe.",
       "download": "Stiahnuť moju objednávku"
     },
     "jobs": {

@@ -1139,10 +1139,7 @@
       "title": "Transferir a sua encomenda",
       "intro": "Arraste a sua encomenda (PDF, Excel ou CSV) ou cole números de artigo, de modelo ou EAN. Recebe as fotos exatamente do que encomendou.",
       "label": "Ou cole números de artigo, de modelo ou EAN",
-      "detected_one": "{{count}} código reconhecido",
-      "detected_many": "{{count}} códigos reconhecidos",
-      "detected_other": "{{count}} códigos reconhecidos",
-      "tooMany": "No máximo {{max}} códigos de cada vez.",
+      "lines": "Linhas: {{lines}}",
       "submit": "Procurar a minha encomenda",
       "results": "Resultados",
       "addAll_one": "Adicionar {{count}} artigo à seleção",
@@ -1161,6 +1158,7 @@
       "soon": "Fotos a caminho",
       "soonHint": "A marca conhece estes artigos. As fotos chegam com a coleção indicada.",
       "unknown": "Não reconhecidos",
+      "withData": "Os dados de artigos ({{formats}}) estão no zip.",
       "download": "Transferir a minha encomenda"
     },
     "jobs": {

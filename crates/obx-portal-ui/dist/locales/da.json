@@ -1114,9 +1114,7 @@
       "title": "Download din ordre",
       "intro": "Træk din ordre hertil (PDF, Excel eller CSV), eller indsæt varenumre, modelnumre eller EAN-numre. Du får billederne af præcis det, du har bestilt.",
       "label": "Eller indsæt varenumre, modelnumre eller EAN-numre",
-      "detected_one": "{{count}} kode genkendt",
-      "detected_other": "{{count}} koder genkendt",
-      "tooMany": "Højst {{max}} koder ad gangen.",
+      "lines": "Linjer: {{lines}}",
       "submit": "Find min ordre",
       "results": "Resultater",
       "addAll_one": "Føj {{count}} vare til udvalget",
@@ -1133,6 +1131,7 @@
       "soon": "Billeder følger",
       "soonHint": "Mærket kender disse varer. Billederne kommer med den viste kollektion.",
       "unknown": "Ikke genkendt",
+      "withData": "Varedata ({{formats}}) er med i zip-filen.",
       "download": "Download min ordre"
     },
     "jobs": {

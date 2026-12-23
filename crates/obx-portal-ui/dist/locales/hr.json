@@ -1139,10 +1139,7 @@
       "title": "Preuzmi narudžbu",
       "intro": "Povucite ovamo svoju narudžbu (PDF, Excel ili CSV) ili zalijepite brojeve artikala, modela ili EAN kodove. Dobivate fotografije točno onoga što ste naručili.",
       "label": "Ili zalijepite brojeve artikala, modela ili EAN kodove",
-      "detected_one": "Prepoznat {{count}} kod",
-      "detected_few": "Prepoznata {{count}} koda",
-      "detected_other": "Prepoznato {{count}} kodova",
-      "tooMany": "Najviše {{max}} kodova odjednom.",
+      "lines": "Redovi: {{lines}}",
       "submit": "Pronađi moju narudžbu",
       "results": "Rezultati",
       "addAll_one": "Dodaj {{count}} artikl u odabir",
@@ -1161,6 +1158,7 @@
       "soon": "Fotografije stižu",
       "soonHint": "Marka poznaje ove artikle. Fotografije stižu s navedenom kolekcijom.",
       "unknown": "Nije prepoznato",
+      "withData": "Podaci o artiklima ({{formats}}) nalaze se u zipu.",
       "download": "Preuzmi moju narudžbu"
     },
     "jobs": {

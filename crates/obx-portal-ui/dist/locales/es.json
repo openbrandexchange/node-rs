@@ -1139,10 +1139,7 @@
       "title": "Descargar tu pedido",
       "intro": "Arrastra tu pedido (PDF, Excel o CSV) o pega números de artículo, de modelo o EAN. Obtienes las fotos de exactamente lo que pediste.",
       "label": "O pega números de artículo, de modelo o EAN",
-      "detected_one": "{{count}} código reconocido",
-      "detected_many": "{{count}} códigos reconocidos",
-      "detected_other": "{{count}} códigos reconocidos",
-      "tooMany": "Como máximo {{max}} códigos a la vez.",
+      "lines": "Líneas: {{lines}}",
       "submit": "Buscar mi pedido",
       "results": "Resultados",
       "addAll_one": "Añadir {{count}} artículo a la selección",
@@ -1161,6 +1158,7 @@
       "soon": "Fotos en camino",
       "soonHint": "La marca conoce estos artículos. Sus fotos llegan con la colección indicada.",
       "unknown": "No reconocidos",
+      "withData": "Los datos de artículos ({{formats}}) van en el zip.",
       "download": "Descargar mi pedido"
     },
     "jobs": {

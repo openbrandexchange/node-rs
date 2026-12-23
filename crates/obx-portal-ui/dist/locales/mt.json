@@ -1189,12 +1189,7 @@
       "title": "Niżżel l-ordni tiegħek",
       "intro": "Ġib l-ordni tiegħek hawn (PDF, Excel jew CSV) jew waħħal numri tal-oġġetti, numri tal-mudelli jew kodiċijiet EAN. Tieħu r-ritratti eżatt ta’ dak li ordnajt.",
       "label": "Jew waħħal numri tal-oġġetti, numri tal-mudelli jew kodiċijiet EAN",
-      "detected_one": "Kodiċijiet magħrufa: {{count}}",
-      "detected_two": "Kodiċijiet magħrufa: {{count}}",
-      "detected_few": "Kodiċijiet magħrufa: {{count}}",
-      "detected_many": "Kodiċijiet magħrufa: {{count}}",
-      "detected_other": "Kodiċijiet magħrufa: {{count}}",
-      "tooMany": "Massimu ta’ {{max}} kodiċi f’daqqa.",
+      "lines": "Linji: {{lines}}",
       "submit": "Sib l-ordni tiegħi",
       "results": "Riżultati",
       "addAll_one": "Żid l-oġġetti mal-għażla ({{count}})",
@@ -1217,6 +1212,7 @@
       "soon": "Ir-ritratti ġejjin",
       "soonHint": "Il-brand jaf dawn l-oġġetti. Ir-ritratti jaslu mal-kollezzjoni murija.",
       "unknown": "Mhux magħrufa",
+      "withData": "Id-dettalji tal-oġġetti ({{formats}}) jinsabu fiż-zip.",
       "download": "Niżżel l-ordni tiegħi"
     },
     "jobs": {

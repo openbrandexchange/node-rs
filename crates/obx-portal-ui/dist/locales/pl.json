@@ -1164,11 +1164,7 @@
       "title": "Pobierz swoje zamówienie",
       "intro": "Przeciągnij swoje zamówienie (PDF, Excel lub CSV) albo wklej numery artykułów, modeli lub kody EAN. Dostaniesz zdjęcia dokładnie tego, co zamówiono.",
       "label": "Albo wklej numery artykułów, modeli lub kody EAN",
-      "detected_one": "Rozpoznano {{count}} kod",
-      "detected_few": "Rozpoznano {{count}} kody",
-      "detected_many": "Rozpoznano {{count}} kodów",
-      "detected_other": "Rozpoznano {{count}} kodu",
-      "tooMany": "Maksymalnie {{max}} kodów naraz.",
+      "lines": "Wiersze: {{lines}}",
       "submit": "Znajdź moje zamówienie",
       "results": "Wyniki",
       "addAll_one": "Dodaj {{count}} artykuł do wyboru",
@@ -1189,6 +1185,7 @@
       "soon": "Zdjęcia wkrótce",
       "soonHint": "Marka zna te artykuły. Zdjęcia pojawią się wraz z podaną kolekcją.",
       "unknown": "Nie rozpoznano",
+      "withData": "Dane artykułów ({{formats}}) są w pliku zip.",
       "download": "Pobierz moje zamówienie"
     },
     "jobs": {

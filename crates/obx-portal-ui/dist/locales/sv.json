@@ -1114,9 +1114,7 @@
       "title": "Ladda ner din beställning",
       "intro": "Dra hit din beställning (PDF, Excel eller CSV) eller klistra in artikelnummer, modellnummer eller EAN-koder. Du får bilderna på exakt det du har beställt.",
       "label": "Eller klistra in artikelnummer, modellnummer eller EAN-koder",
-      "detected_one": "{{count}} kod igenkänd",
-      "detected_other": "{{count}} koder igenkända",
-      "tooMany": "Högst {{max}} koder åt gången.",
+      "lines": "Rader: {{lines}}",
       "submit": "Hitta min beställning",
       "results": "Resultat",
       "addAll_one": "Lägg till {{count}} artikel i urvalet",
@@ -1133,6 +1131,7 @@
       "soon": "Bilder kommer",
       "soonHint": "Varumärket känner till artiklarna. Bilderna kommer med den angivna kollektionen.",
       "unknown": "Känns inte igen",
+      "withData": "Artikeldata ({{formats}}) finns i zip-filen.",
       "download": "Ladda ner min beställning"
     },
     "jobs": {
